@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>AI recipe: Dida Boža – guide and review</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Open+Sans:wght@400;600;700&display=block">
+<style>
+  @page{size:A4;margin:13mm 14mm 12mm}
+  *{box-sizing:border-box}
+  body{font:8.9pt/1.38 'Open Sans',sans-serif;color:#2e2219;margin:0}
+  h1{font:700 17pt/1.15 'Lora',serif;color:#48301e;margin:0}
+  .sub{color:#56652c;font-weight:600;margin:2px 0 8px;font-size:8.6pt}
+  h2{font:700 10.6pt 'Lora',serif;color:#48301e;margin:9px 0 3px;border-bottom:1.5px solid #e4d8bd;padding-bottom:2px}
+  p{margin:2px 0 4px}
+  ul{margin:2px 0 4px;padding-left:15px}
+  li{margin:1px 0}
+  table{border-collapse:collapse;width:100%;margin:3px 0 5px;font-size:8.3pt}
+  th{background:#56652c;color:#fbf4e4;text-align:left;padding:3px 5px;font-weight:600}
+  td{border-bottom:1px solid #e4d8bd;padding:2.5px 5px;vertical-align:top}
+  code{font-family:Consolas,monospace;font-size:8pt;background:#f3ecdc;padding:0 3px;border-radius:2px}
+  pre{font-family:Consolas,monospace;font-size:7.9pt;background:#f3ecdc;padding:5px 7px;margin:3px 0 5px;border-radius:3px;white-space:pre-wrap}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  .box{background:#fbf4e4;border-left:3px solid #a87320;padding:5px 8px;margin:4px 0}
+  .ok{color:#3d6b2a;font-weight:700}
+  .brk{break-before:page}
+  b{color:#48301e}
+  .hr{color:#73665a;font-style:italic}
+</style></head><body>
+
+<h1>AI recipe: three Instagram posts for Dida Boža</h1>
+<div class="sub">Guide and review · Karla · 28 Nov 2026 · Instagram: @dida_boza · didaboza.hr</div>
+
+<h2>1. Brand and result</h2>
+<p><b>Dida Boža</b> (Hermes International d.o.o.) is one of the two brands the task suggests. It has a real, strong story: the brand is named after the owner's grandfather from Vodice, who grew figs, olives and grapes for wine. It has recognisable packaging and products that show naturally through recipes. Its last 12 Instagram posts are dominated by B2B gift boxes, its own posts have no comments, and there are no recipe carousels. The posts are for a Croatian audience, so the text on the images and the captions are in Croatian (English translation in italics).</p>
+<table>
+  <tr><th>Post</th><th>Format</th><th>Goal</th><th>Why</th></tr>
+  <tr><td><b>1</b> "Jedna smokva. Četiri recepta." <span class="hr">One fig. Four recipes.</span></td><td>carousel, 6 slides</td><td>saves</td><td>Fig is the first, award-winning product; recipes are content people save, and the feed has none.</td></tr>
+  <tr><td><b>2</b> "Didina šljiva. Za hladne dane." <span class="hr">Dida's plum. For cold days.</span></td><td>single image</td><td>purchase interest</td><td>A winter product with verified facts: plum is the only ingredient, 300 g of plums per 100 g, 25 plums per jar.</td></tr>
+  <tr><td><b>3</b> "Dida ne zna što je AI. Dida zna Paint." <span class="hr">Dida doesn't know what AI is. Dida knows Paint.</span></td><td>carousel, 3 slides</td><td>reactions, shares</td><td>An anti-AI Black Friday joke breaks the polished feed, without promising a discount we do not know.</td></tr>
+</table>
+
+<h2>2. How to run it</h2>
+<div class="cols"><div>
+<p>Requirements: Node 22+, Chrome or Edge, Python 3 + Pillow. Keys are never shipped: an example configuration is in <code>.env.example</code>.</p>
+<pre>npm install &amp;&amp; pip install pillow
+npm run backgrounds   # AI backgrounds
+npm run render        # HTML → PNG in output/
+npm run qa            # checks → qa_report.json</pre>
+</div><div>
+<p><b>Phases 1–4</b> are run by Claude Code following the prompts in <code>prompts/</code>. Start command (in <code>prompts/00_start.md</code>):</p>
+<pre>Run the AI recipe for Instagram posts following prompts/01_brief.md
+to prompts/06_qa.md, in order. If a phase's output files exist,
+skip it. After phase 3, ask me to approve the plan.</pre>
+</div></div>
+<p><b>AI backgrounds:</b> with <code>OPENAI_API_KEY</code> in <code>.env</code>, OpenAI generates them (<code>gpt-image-1</code>, configurable); without a key, the script writes <code>backgrounds/PROMPTS.md</code> for manual work in ChatGPT or Gemini; <code>--provider=pollinations</code> works without a key. Existing backgrounds are skipped.</p>
+
+<h2>3. Phases</h2>
+<table>
+  <tr><th>Phase</th><th>Input</th><th>What it does</th><th>Output</th></tr>
+  <tr><td>1. Brief</td><td>user's answers, logo, jars</td><td>brand, products, goals, constraints</td><td><code>brief.json</code>, <code>assets/</code></td></tr>
+  <tr><td>2. Analysis</td><td>website (149 pages), labels, Instagram (12 posts)</td><td>tone, colours (from the CSS and post images), fonts, topics; every claim marked verified / assumption / risk</td><td><code>analysis.md</code>, <code>sources.json</code></td></tr>
+  <tr><td>3. Plan</td><td>analysis, brief</td><td>goal, format, concept, slides, reasoning; <b>human approval</b></td><td><code>plan.json</code>, <code>plan.md</code></td></tr>
+  <tr><td>4. Copy</td><td>plan, sources</td><td>headlines, recipes, captions, hashtags, alt text; revisions in <code>revisions</code></td><td><code>copy.json</code>, <code>copy.md</code></td></tr>
+  <tr><td>5. Visuals</td><td>copy, plan, assets</td><td>AI backgrounds, then HTML templates → PNG 1080×1350</td><td><code>backgrounds/</code>, <code>output/</code></td></tr>
+  <tr><td>6. Check</td><td>finished posts</td><td>automatic and manual checks, human review</td><td><code>qa.md</code>, <code>qa_report.json</code></td></tr>
+</table>
+<p>Each phase saves a file, so work resumes from the last saved phase.</p>
+
+<h2>4. Key decisions</h2>
+<ul>
+  <li><b>AI draws neither the product nor the text.</b> The image model only makes food scenes (every prompt forbids text, jars and people). The real jar, the logo and all text are added by code, so the label and logo are always accurate.</li>
+  <li><b>The Paint look is code</b> (HTML/CSS/SVG): no generated images and no Windows logo.</li>
+  <li><b>The label takes precedence over the website.</b> The website says "Šljiva bez šećera" (sugar-free plum), the label says "bez dodanog šećera" (no added sugar). The plum spread is not organic, so "eko" appears nowhere.</li>
+  <li><b>We do not repeat claims from the brand's website</b> that are health-related or unverifiable ("lowers blood pressure", "suitable for diabetics", "100% organic").</li>
+  <li><b>Style from the brand's Instagram</b>: short headlines ending with a full stop, colours sampled from the posts, a small logo top left.</li>
+  <li><b>Backgrounds from ChatGPT, not from the free service.</b> The Pollinations test image did not follow the prompt (no prosciutto or figs), had a low resolution and the service's logo, which we did not want to crop out.</li>
+</ul>
+
+<h2 class="brk">5. Checking the result</h2>
+<p><code>npm run qa</code>: <span class="ok">11/11</span>. It checks: 10 images at 1080×1350; captions match <code>copy.json</code>; every claim has a source and there is no forbidden wording; the logo and jars come only from <code>assets/</code> (originals from didaboza.hr, sha256 in the report); the origin of the AI backgrounds is recorded; colours and fonts come from the analysis, and every colour in the code is recorded in the plan; contrast meets WCAG AA (5.8–21); the smallest visible text is 24 px (≈ 8.6 pt on a phone).</p>
+<p>All backgrounds (no text, jars or people) and all slides were reviewed manually, also at phone size. Minor deviations are recorded in <code>qa.md</code>: in the Brie cake photo the top half of the cheese is put back on the jam, and Black Friday was on 27 Nov.</p>
+<div class="box"><b>Reproducibility test run.</b> A new agent in Claude Code, with no context, got a clean copy of the project (brief, logo, jars, prompts, code and the ChatGPT backgrounds) and the start command. In ~13 minutes it went through all 6 phases: its own analysis, plan, copy, 10 images and a passing QA. The posts were different but comparable ("Jedna tegla. Četiri ideje.", "Šljiva. Za hladna jutra."). It reported 17 unclear points (shape of the JSON files, the wrong <code>crawl/main/</code> folder, formats tied to the templates, missing <code>manual.json</code>, no date check). All were built into the prompts (<code>prompts/schemas.md</code>) and the code.</div>
+
+<h2>6. Limitations: what varies between runs</h2>
+<ul>
+  <li><b>AI backgrounds</b> are different every time and need to be reviewed. The layout does not depend on details of the photo, because the jar sits in a corner where the prompt asks for empty space.</li>
+  <li><b>Wording</b> in phases 2–4 varies, but the rules in the prompts and <code>check_copy.py</code> keep it within the same limits (sources, forbidden claims, headline length). Logo, jars, layout, colours, fonts and post 3 stay the same.</li>
+    <li><b>Phases 2–4 are not automated in the app</b>; they are run in Claude Code following the prompts. The planned web interface with Claude API calls was not built.</li>
+  <li><b>Test on a second brand</b> (Croxet, crochet bags, Instagram only, <code>another_brand_test/</code>): ~17 min, QA 11/11, but the templates, palette, hashtag and some checks had to be reworked, and two QA checks first passed falsely.</li>
+  <li>The brand's website changes (sales, prices, range), so the analysis should be repeated before new posts. Without logging in, only 12 Instagram posts are visible and there is no reach data.</li>
+</ul>
+
+<h2>7. Example of my own revision of an AI suggestion</h2>
+<div class="box"><b>"Šljiva bez šećera" → "bez dodanog šećera" + "Sadrži prirodno prisutne šećere."</b><br>
+The first suggestion took the product name from the website, "sugar-free plum". The label says "no added sugar", and the spread has 37 g of sugar per 100 g, so "sugar-free" would be misleading; we added "contains naturally occurring sugars". The product page also says "suitable for diabetics", which is a health claim, so it was removed. All revisions (6 of them, e.g. "best-known" → "award-winning, our first product", yogurt → Brie cake) are recorded in <code>copy.json → revisions</code>.</div>
+
+<h2>8. Time spent</h2>
+<table>
+  <tr><th>What</th><th>Time</th><th>Type</th></tr>
+  <tr><td>My work: brief, reviewing the analysis, approvals, manual background generation, reviewing images and QA</td><td>2–3 h</td><td>active work</td></tr>
+  <tr><td>Agent work in Claude Code (analysis, plan, copy, code)</td><td>during the active work; not measured separately</td><td>alongside review</td></tr>
+  <tr><td>Generating 5 backgrounds in ChatGPT</td><td>5–10 min</td><td>waiting</td></tr>
+  <tr><td>Pollinations test image · render of 10 images · QA</td><td>48 s · 12 s · 10 s</td><td>waiting</td></tr>
+  <tr><td>Test run of the whole recipe (new agent, phases 1–6)</td><td>~13 min</td><td>waiting</td></tr>
+</table>
+
+<h2>9. Proposed improvement: learning from results</h2>
+<ul>
+  <li><b>Data:</b> Instagram Insights per post (saves, shares and comments relative to reach, link clicks), human edits before approval (the difference between the suggestion and the approved text), rejection reasons and QA failures.</li>
+  <li><b>What changes:</b> the rules in the prompts. Repeated edits become new rules in <code>global_rules</code> (e.g. "always the conditional for Dida"), and rejected claims go into <code>do_not_use</code>. The weights of content types in phase 3 also change according to the save and share rates, as does the choice of templates and headline styles that performed better.</li>
+  <li><b>How to check that the new version is better:</b> an A/B comparison of two covers or two headlines for the same post (e.g. a story or an ad with the same budget), with a metric fixed in advance (saves ÷ reach) and a 7-day window. Fewer human edits per post and 0 QA failures are tracked as well. A new prompt version replaces the old one only after it wins on at least two posts.</li>
+  <li><b>Next technical step:</b> call phases 2–4 through the Claude API from the same Node app, with a simple brief form and an "Approve" button that records the approval and edits. Collect the brand settings in <code>brand.json</code>.</li>
+</ul>
+</body></html>

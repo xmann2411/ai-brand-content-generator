@@ -1,0 +1,336 @@
+{
+  "phase": 3,
+  "created": "2026-11-28",
+  "inputs": [
+    "analysis.md",
+    "sources.json",
+    "brief (task plan: Dida Boža AI recipe)"
+  ],
+  "status": "approved 2026-11-28 (Karla)",
+  "brand": "Dida Boža",
+  "instagram": "https://www.instagram.com/dida_boza/",
+  "language_note": "Fields that appear on the images or in captions (headline, label, sub, fact_line, hashtags) are in Croatian; everything else is in English.",
+  "global_rules": {
+    "pipeline": {
+      "image_model": "only backgrounds and food scenes; no text, no jar, no logo, no label, no people",
+      "code_html_css": "logo, the real jar photo, all text on the images, the whole Paint look (post 3)",
+      "claude": "copy, recipes, captions; every fact must have an id from sources.json"
+    },
+    "format": {
+      "feed": "1080x1350 (4:5)",
+      "reason_source": "ig-format"
+    },
+    "palette": {
+      "cream_bg": "#fbf4e4",
+      "olive": "#56652c",
+      "wine": "#a2182f",
+      "brown_text": "#48301e",
+      "gold": "#a87320",
+      "dark_green": "#263522",
+      "beige_web": "#efebe7",
+      "fig_label_orange": "orange-red from the fig label (taken from the packshot)",
+      "plum_label_navy": "navy/purple from the plum label (taken from the packshot)",
+      "sources": [
+        "ig-colors",
+        "brand-colors"
+      ],
+      "plum_night": "#1d1f3a  (derived: navy from the plum label, for the dark overlay behind the text on post 2)",
+      "cream_on_green": "#efe3a4  (website: menu and footer text on green; call to action on post 1)",
+      "gold_light": "#e6c77a  (derived: a lighter version of gold #a87320 for labels on a dark background)"
+    },
+    "type": {
+      "headline": "Lora Bold; short sentences ending with a full stop (\"Smokva. S čilijem.\")",
+      "label": "Open Sans SemiBold, upper case, letter spacing ~0.12em (\"EKOLOŠKI DŽEM · 240 G\")",
+      "body": "Open Sans Regular",
+      "accent": "Patrick Hand, only for short 'Dida' notes",
+      "min_sizes_px": {
+        "headline": 72,
+        "label": 26,
+        "body": 34
+      },
+      "sources": [
+        "brand-fonts",
+        "ig-headline-style"
+      ]
+    },
+    "logo": "official PNG from didaboza.hr (logo-files); never redraw, reshape or recolour it; small, top left, as on the brand's Instagram",
+    "caption_style": "short first line (an emoji if wanted), 2–3 short paragraphs, practical lines with emojis (🛒 📩), informal 'ti'; #didaboza + 2–4 topical hashtags",
+    "claims_forbidden": [
+      "health claims (vitamins, blood pressure, diabetics, detox, immunity)",
+      "'bez šećera' (sugar-free) – we only use 'bez dodanog šećera' (no added sugar), as on the label",
+      "'eko'/'organski' (eco/organic) for the plum spread",
+      "'100% organski' (100% organic) for the whole range",
+      "specific discounts and prices",
+      "invented Dida quotes; only 'Priroda je u najmanjemu najveća' is allowed (quote-priroda)",
+      "'najpoznatiji', 'najprodavaniji', 'hit' (best known, best selling, a hit) as a fact"
+    ]
+  },
+  "assets_required": [
+    {
+      "id": "logo",
+      "url": "https://www.didaboza.hr/site/assets/files/2152/dida-boza---logo---color-s-dalmatia-ispod.png",
+      "save_as": "assets/logo.png",
+      "human_step": true,
+      "downloaded": "2026-11-28"
+    },
+    {
+      "id": "jar_fig_240",
+      "url": "https://www.didaboza.hr/site/assets/files/1053/ekoloski_dzem_smokva_240g__3.png",
+      "save_as": "assets/jar_fig_240.png",
+      "human_step": true,
+      "downloaded": "2026-11-28"
+    },
+    {
+      "id": "jar_plum_240",
+      "url": "https://www.didaboza.hr/site/assets/files/1838/wsljiva-db-240g-packshot.png",
+      "save_as": "assets/jar_plum_240.png",
+      "human_step": true,
+      "downloaded": "2026-11-28"
+    },
+    {
+      "id": "jar_fig_alt",
+      "url": "https://www.didaboza.hr/site/assets/files/1144/ekoloski_dzem_dida_boza_smokva_240.png",
+      "save_as": "assets/jar_fig_240_alt.png",
+      "human_step": true,
+      "note": "backup in case 1053 has a background that is hard to cut out",
+      "downloaded": "2026-11-28"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post1",
+      "label": "Post 1",
+      "title": "Jedna smokva. Četiri recepta.",
+      "title_en": "One fig. Four recipes.",
+      "goal": "saves",
+      "format": "carousel, 6 slides, 1080x1350",
+      "product": {
+        "name_on_label": "Ekološki ekstra džem Smokva, 240 g",
+        "name_on_web": "Smokva, Ekološki džem",
+        "sources": [
+          "fig-name-label"
+        ]
+      },
+      "concept": "A practical 'how to use it all' guide for the fig jam, the brand's first and award-winning product. Each slide is one recipe in 3 steps that people come back to when they need an idea for the table, which is why the goal is saves.",
+      "rationale": [
+        "There is not a single recipe carousel in the last 12 posts; the feed is full of B2B gift boxes, so this is useful content for the end customer (ig-low-engagement, analysis.md 13.3).",
+        "Recipes and 'try it with' lists are a constant part of the brand's website (fig-uses, recipe-brie).",
+        "The brand's own posts get no comments; saves are a more realistic and measurable goal (ig-low-engagement).",
+        "Fig is the first product and the award winner, so it is the natural 'face' of the post (fig-first-product, fig-awards)."
+      ],
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "headline": "Jedna smokva. Četiri recepta.",
+          "label": "EKOLOŠKI DŽEM · 240 G",
+          "sub": "Nagrađivani džem od smokve, naš prvi proizvod.",
+          "visual": "cream background #fbf4e4; the real fig jar, large, right or centre; small logo top left; a discreet hand-drawn fig leaf in CSS/SVG",
+          "ai_background": null,
+          "sources": [
+            "fig-first-product",
+            "fig-awards",
+            "ig-headline-style"
+          ]
+        },
+        {
+          "n": 2,
+          "type": "recipe",
+          "headline": "Smokva. Sir. Pršut.",
+          "recipe": "board with cheeses and prosciutto",
+          "steps_brief": "1) arrange the cheeses (aged, goat, blue); 2) add prosciutto and walnuts; 3) jam in a bowl in the middle",
+          "ai_background": "wooden board on a stone table, several kinds of cheese, thin slices of prosciutto, walnuts, fresh figs, warm daylight, 45° top view, empty space lower right for the jar, no jars and no text",
+          "jar": "jar_fig_240, lower right, with a soft shadow",
+          "sources": [
+            "fig-cheeses",
+            "fig-uses"
+          ]
+        },
+        {
+          "n": 3,
+          "type": "recipe",
+          "headline": "Brie torta. Za 5 minuta.",
+          "recipe": "Brie cake (the brand's official recipe)",
+          "steps_brief": "1) cut the chilled brie in half; 2) spread with 4 spoons of fig jam; 3) sprinkle with chopped walnuts and serve cold",
+          "ai_background": "a round brie cut horizontally, spread with dark golden jam and sprinkled with walnuts, on a white plate, linen tablecloth, natural light, empty space on the right for the jar, no jars and no text",
+          "jar": "jar_fig_240, right",
+          "note": "replaces 'yogurt and nuts' from the original plan: the website gives no backing for it with fig, while the Brie cake is an official 3-step recipe",
+          "sources": [
+            "recipe-brie"
+          ]
+        },
+        {
+          "n": 4,
+          "type": "recipe",
+          "headline": "Palačinke. Nedjeljno jutro.",
+          "recipe": "crêpes with fig jam and walnuts",
+          "steps_brief": "1) make thin crêpes; 2) spread with fig jam; 3) fold and sprinkle with walnuts",
+          "ai_background": "stacked thin crêpes on a ceramic plate, a drizzle of dark golden jam, chopped walnuts, a cup of coffee, wooden table, morning light, empty space on the left for the jar, no jars and no text",
+          "jar": "jar_fig_240, left",
+          "sources": [
+            "pancakes-blog"
+          ]
+        },
+        {
+          "n": 5,
+          "type": "recipe",
+          "headline": "Glazura. Za blagdansko pečenje.",
+          "recipe": "roast chicken or pork glazed with fig jam",
+          "steps_brief": "1) roast the meat almost to the end; 2) brush with fig jam; 3) roast 10 more minutes to caramelise",
+          "ai_background": "glossy glazed roast on a wooden board, rosemary, roast potatoes, a festive table without decorations with text, warm evening light, empty space on the right for the jar, no jars and no text",
+          "jar": "jar_fig_240, right",
+          "note": "the brand recommends the jam 'as a glaze for roast meat'; the exact method is our suggestion, not an official recipe",
+          "sources": [
+            "fig-uses"
+          ]
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "headline": "Spremi za kasnije.",
+          "sub": "Sljedeći put kad otvoriš teglu, imaš četiri ideje.",
+          "accent_note": "\"Priroda je u najmanjemu najveća.\" – Dida (Patrick Hand, small)",
+          "visual": "olive background #56652c, cream text, a 'save' icon drawn in CSS, logo bottom centre",
+          "ai_background": null,
+          "sources": [
+            "quote-priroda",
+            "ig-colors"
+          ]
+        }
+      ],
+      "caption_brief": "First line: one jar, four ideas. Briefly: fig is our first product and it has won awards (without listing them). Call to action: save the post. An optional closing question: which recipe will you try first?",
+      "hashtags": [
+        "#didaboza",
+        "#smokva",
+        "#dzemodsmokve",
+        "#recepti"
+      ],
+      "risks": [
+        "the steps for recipes 2, 4 and 5 are our suggestions; it must be clear they are not presented as the brand's official recipes"
+      ]
+    },
+    {
+      "id": "post2",
+      "label": "Post 2",
+      "title": "Didina šljiva. Za hladne dane.",
+      "title_en": "Dida's plum. For cold days.",
+      "goal": "purchase interest (click to didaboza.hr)",
+      "format": "single image, 1080x1350",
+      "product": {
+        "name_on_label": "Pekmez Šljiva, bez dodanog šećera, 240 g",
+        "name_on_web": "Šljiva bez šećera, pekmez, 240 g",
+        "use_in_copy": "Pekmez od šljiva bez dodanog šećera",
+        "sources": [
+          "plum-label"
+        ]
+      },
+      "concept": "The real plum jar in a warm winter setting. One fact carries the post: 100 g of spread is made from 300 g of plums, and plum is the only ingredient.",
+      "rationale": [
+        "Plum spread is a winter product; the brand itself suggests dumplings, crêpes, roasts and game (plum-uses).",
+        "'300 g of plums per 100 g' and 'ingredients: plum' are verified, concrete and memorable facts without health claims (plum-ingredients).",
+        "Plum was not in the last 12 posts, but it is featured on the website's home page (analysis.md 6.2).",
+        "'Hit of the winter' is only a creative frame, not data, so we do not use it as a claim (plum-hit-winter)."
+      ],
+      "image": {
+        "headline": "Didina šljiva. Za hladne dane.",
+        "label": "PEKMEZ · 240 G · BEZ DODANOG ŠEĆERA",
+        "fact_line": "300 g šljiva u 100 g pekmeza.",
+        "layout": "jar in the lower third, centred; headline on top on a cream or dark field depending on the background; small logo top left",
+        "ai_background": "wooden table by a window, winter morning light, a ceramic cup of steaming tea, a wool blanket in the background, a plate of crêpes or dumplings, a few fresh plums, warm tones with a navy accent, empty space bottom centre for the jar, no jars and no text",
+        "jar": "jar_plum_240",
+        "sources": [
+          "plum-label",
+          "plum-ingredients",
+          "ig-headline-style",
+          "plum-25-fruits"
+        ],
+        "fact_line_alt": "25 plodova šljive u jednoj tegli."
+      },
+      "caption_brief": "What it is: plum spread with no added sugar, plum is the only ingredient, 300 g of plums per 100 g, 25 plums in a 240 g jar (badge on the label). Who it is for: breakfast (crêpes, bread) and winter dishes (dumplings, with roasts and cheese). Where: 🛒 didaboza.hr; list of shops at didaboza.hr/hr/gdje-kupiti/. No price or discount.",
+      "hashtags": [
+        "#didaboza",
+        "#pekmez",
+        "#sljiva",
+        "#zimskidorucak"
+      ],
+      "facts_allowed": [
+        "plum-label",
+        "plum-ingredients",
+        "plum-uses",
+        "plum-sizes",
+        "where-to-buy",
+        "plum-25-fruits"
+      ],
+      "risks": [
+        "do not write 'bez šećera' (sugar-free), 'eko' (eco), 'za dijabetičare' (for diabetics) or the price",
+        "the list of shops applies to the whole range, not specifically to the plum spread – so link to 'Gdje kupiti' (where to buy) rather than listing chains"
+      ]
+    },
+    {
+      "id": "post3",
+      "label": "Post 3",
+      "title": "Dida ne zna što je AI. Dida zna Paint.",
+      "title_en": "Dida doesn't know what AI is. Dida knows Paint.",
+      "goal": "reactions and shares",
+      "format": "carousel, 3 slides, 1080x1350, all drawn in code (HTML/CSS/SVG), no generated images",
+      "concept": "While everyone has polished AI visuals for Black Friday, Dida 'makes' the post in old Paint: grey window bar, colour palette, a crooked line, spray dots, a pixel font and the real jar pasted in like a bad collage. The joke is on AI and Black Friday, not on Dida.",
+      "rationale": [
+        "The brand's feed is polished and uniform; a deliberately 'bad' design stands out and invites sharing (analysis.md 13.3–13.4).",
+        "It links the story of a real man who worked with his hands to the verified fact that every fig is opened and checked by hand (ig-real-man, hand-opened-figs).",
+        "It promises no discount, because we do not know the Black Friday offer (claims_forbidden).",
+        "All visuals are code: the logo and jar stay accurate and there is no image-generator risk (pipeline)."
+      ],
+      "slides": [
+        {
+          "n": 1,
+          "headline": "Dida ne zna što je AI.",
+          "visual": "Win95 window: grey title bar 'crni_petak.bmp – Paint', toolbar on the left, colour palette at the bottom; on the canvas a crooked black line, a yellow sun drawn 'with the mouse', spray dots",
+          "sources": []
+        },
+        {
+          "n": 2,
+          "headline": "Dida zna Paint.",
+          "visual": "the real fig jar pasted slightly askew with a dashed selection box and a white edge from bad cutting; text in a 'pixel' font: 'svaka smokva ručno otvorena i pregledana' (every fig opened and checked by hand)",
+          "jar": "jar_fig_240",
+          "sources": [
+            "hand-opened-figs"
+          ]
+        },
+        {
+          "n": 3,
+          "headline": "Dida ne radi popuste na kvalitetu.",
+          "sub": "Ali svrati na didaboza.hr pa vidi što te čeka.",
+          "visual": "the same window; the real logo 'pasted' into the corner; the 'eraser' has erased part of the word 'POPUST' (discount)",
+          "logo": "logo",
+          "sources": []
+        }
+      ],
+      "caption_brief": "Short and witty: while everyone draws with AI, Dida opened Paint. Link to handwork (every fig is opened and checked by hand). Call to action: send this to someone who still draws in Paint. 🛒 didaboza.hr. No discounts or prices.",
+      "hashtags": [
+        "#didaboza",
+        "#crnipetak",
+        "#paint"
+      ],
+      "timing_note": "Black Friday 2026 was on 27 Nov. For the demo, the post is delivered as if for that day; if it were really published later, the same copy works as 'Black Weekend' or for Cyber Monday on 30 Nov.",
+      "risks": [
+        "do not use the Microsoft or Windows logo; only the generic Win95 look and the word 'Paint' in the text",
+        "'Dida ne radi popuste na kvalitetu' (Dida doesn't discount quality) is a brand slogan, not a Dida quote – do not put it in quotation marks as his words",
+        "the tone must stay warm: he is a real person who has passed away"
+      ]
+    }
+  ],
+  "human_steps": [
+    "download the logo and jar photos into assets/ – done 2026-11-28",
+    "approve the plan before phase 4 – done 2026-11-28",
+    "check the green badge on the plum label – confirmed: \"25 PLODOVA ŠLJIVE\" (25 plums)",
+    "review the QA checklist before delivery (phase 6)"
+  ],
+  "approval": {
+    "date": "2026-11-28",
+    "by": "Karla",
+    "decisions": [
+      "post 1: Brie cake instead of yogurt",
+      "post 3: 3-slide carousel"
+    ]
+  }
+}

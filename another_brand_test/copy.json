@@ -1,0 +1,305 @@
+{
+  "brand": "Croxet",
+  "language": "hr (post copy); notes and revisions are in English",
+  "posts": [
+    {
+      "id": "post1",
+      "title": "Prugasta. S resama. Jedina takva.",
+      "image": {
+        "label": "Ručno heklano · Samobor",
+        "headline": "Prugasta. S resama. Jedina takva.",
+        "fact_line": "Od recikliranog materijala. Čvrsta, drži oblik.",
+        "fine_print": "Narudžbe u DM · katalog u biou",
+        "footer": "@croxetingprojects",
+        "product": "bag_fringe_brown_stripes.webp",
+        "sources": [
+          "brief-products",
+          "ig-unique",
+          "ig-recycled",
+          "ig-sturdy",
+          "ig-order-dm",
+          "ig-bio"
+        ],
+        "alt_text": "Ručno heklana prugasta torba na rame u smeđoj, tamnosmeđoj i bež boji, s dugim resama, ispred toplog zida sa sjenama lišća. Uz nju logo Croxet i natpis: Prugasta. S resama. Jedina takva."
+      },
+      "caption": "Prugasta, s resama i jedina takva 🧶\n\nRučno heklana od recikliranog materijala. Čvrsta je i drži oblik, a rese su bonus 😌\n\nNe mogu obećati da ću istu napraviti dvaput, pa ako ti je zapela za oko, ne čekaj predugo. Ima i sestru s tamnozelenim prugama, ali o njoj u sljedećoj objavi 👀\n\n💌 narudžbe i pitanja u DM\n🔗 katalog je u biou\n🚚 poštarina je besplatna",
+      "hashtags": [
+        "#croxet",
+        "#heklanetorbice",
+        "#handmadeincroatia",
+        "#crochetbag"
+      ],
+      "caption_sources": [
+        "ig-recycled",
+        "ig-sturdy",
+        "ig-unique",
+        "ig-bio",
+        "brief-products",
+        "ig-order-dm",
+        "ig-free-shipping",
+        "ig-hashtags"
+      ],
+      "title_en": "Striped. With fringes. One of a kind."
+    },
+    {
+      "id": "post2",
+      "title": "Svaka ima karakter. Koja si ti?",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "label": "Mali test osobnosti",
+          "headline": "Svaka ima karakter. Koja si ti?",
+          "sub": "Četiri torbice, četiri tipa. Prepoznaj sebe (ili frendicu).",
+          "hint": "listaj dalje →",
+          "products": [
+            "bag_red_chain.webp",
+            "bag_olive_flowers.webp",
+            "bag_fringe_darkgreen_stripes.webp",
+            "clutch_peach.webp"
+          ],
+          "sources": [
+            "ig-character",
+            "brief-products"
+          ],
+          "alt_text": "Naslovnica karusela: četiri ručno heklane torbice označene brojevima od 1 do 4 i natpis: Svaka ima karakter. Koja si ti?"
+        },
+        {
+          "n": 2,
+          "type": "type",
+          "label": "Tip 1 · Glavni lik",
+          "headline": "Ulaziš. Svi se okrenu.",
+          "steps": [
+            "Kasniš deset minuta, ali stilski.",
+            "Crveni ruž je tvoj potpis.",
+            "Na svakoj fotki ispadneš dobro."
+          ],
+          "tip": "Torba na rame, crvena, s metalnim lancem.",
+          "product": "bag_red_chain.webp",
+          "sources": [
+            "brief-products",
+            "ig-tone"
+          ],
+          "alt_text": "Crvena heklana torba na rame s metalnim lancem ispred stolića kafića u sumrak. Tip 1, glavni lik: Ulaziš. Svi se okrenu."
+        },
+        {
+          "n": 3,
+          "type": "type",
+          "label": "Tip 2 · Vrtlarica u duši",
+          "headline": "Cvijeće i kad je studeni.",
+          "steps": [
+            "Biljke na prozoru imaju imena.",
+            "Tržnica subotom je svetinja.",
+            "Cvjetiće nosiš i zimi."
+          ],
+          "tip": "Torba na rame, maslinasta, s heklanim cvjetićima.",
+          "product": "bag_olive_flowers.webp",
+          "sources": [
+            "brief-products",
+            "ig-tone"
+          ],
+          "alt_text": "Maslinasta heklana torba s ružičastim i bijelim heklanim cvjetićima ispred drvenog vrtnog stola s posudama bilja. Tip 2, vrtlarica u duši."
+        },
+        {
+          "n": 4,
+          "type": "type",
+          "label": "Tip 3 · Slobodna duša",
+          "headline": "Rese lete. Ti ne staješ.",
+          "steps": [
+            "Koncert u petak, sajam u nedjelju.",
+            "Plan je samo okvirni prijedlog.",
+            "Vjetar u kosi je dio outfita."
+          ],
+          "tip": "Torba na rame, prugasta (smeđa, tamnozelena, bež), s resama.",
+          "product": "bag_fringe_darkgreen_stripes.webp",
+          "sources": [
+            "brief-products",
+            "ig-tone"
+          ],
+          "alt_text": "Prugasta heklana torba u smeđoj, tamnozelenoj i bež boji s resama ispred drvene ograde i livade u zlatni sat. Tip 3, slobodna duša."
+        },
+        {
+          "n": 5,
+          "type": "type",
+          "label": "Tip 4 · Uvijek spremna",
+          "headline": "Kava s curama? Već si tamo.",
+          "steps": [
+            "Stigneš prva i čuvaš stol.",
+            "U ruci clutch, u glavi plan B.",
+            "Kava je izgovor, priča je cilj."
+          ],
+          "tip": "Clutch, breskva/bež.",
+          "product": "clutch_peach.webp",
+          "sources": [
+            "brief-products",
+            "ig-tone"
+          ],
+          "alt_text": "Heklani clutch u boji breskve ispred stola kafića s cappuccinom uz prozor. Tip 4, uvijek spremna: Kava s curama? Već si tamo."
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "headline": "Tagaj frendicu koja je ova.",
+          "sub": "Nijedna torbica nije ista dvaput. Baš kao ni vi.",
+          "accent": "Koja si ti: 1, 2, 3 ili 4? Napiši u komentar.",
+          "footer": "katalog u biou · narudžbe u DM",
+          "products": [
+            "clutch_burgundy.webp",
+            "bag_cream_handle.webp",
+            "bag_burgundy_grey_cream.webp",
+            "bag_taupe_sticker.webp"
+          ],
+          "sources": [
+            "ig-bio",
+            "ig-unique",
+            "ig-character",
+            "ig-order-dm"
+          ],
+          "alt_text": "Bordo pozadina s logom Croxet i četiri heklane torbice u nizu. Natpis: Tagaj frendicu koja je ova. Nijedna torbica nije ista dvaput."
+        }
+      ],
+      "caption": "Svaka Croxet torbica ima svoj karakter. Pitanje je samo: koja si ti? 👀\n\n1 – glavni lik\n2 – vrtlarica u duši\n3 – slobodna duša\n4 – uvijek spremna\n\nNapiši broj u komentar i tagaj frendicu koja je definitivno ova 👇\n\nNijedna nije ista dvaput, baš kao ni vi 🤍\n\n🔗 katalog je u biou\n💌 pitanja i narudžbe u DM",
+      "hashtags": [
+        "#croxet",
+        "#heklanetorbice",
+        "#handmadeincroatia",
+        "#crochetbag"
+      ],
+      "caption_sources": [
+        "ig-character",
+        "ig-bio",
+        "ig-unique",
+        "ig-order-dm",
+        "ig-tone",
+        "ig-hashtags"
+      ],
+      "title_en": "Each one has character. Which one are you?"
+    },
+    {
+      "id": "post3",
+      "title": "Heklica ne zna što je AI. (Cyber Monday)",
+      "window_ui": {
+        "title_bar": "heklano_rukom.bmp - Paint",
+        "menu": [
+          "Datoteka",
+          "Uredi",
+          "Prikaz",
+          "Slika",
+          "Boje",
+          "Pomoć"
+        ],
+        "status_bar": "Za pomoć klikni Pomoć. Za torbicu piši u DM."
+      },
+      "slides": [
+        {
+          "n": 1,
+          "headline": "Heklica ne zna što je AI.",
+          "sources": [
+            "ig-no-genai",
+            "brief-paint"
+          ],
+          "alt_text": "Prozor starog programa za crtanje s nespretnim crtežom klupka, heklice i torbice. Natpis: Heklica ne zna što je AI."
+        },
+        {
+          "n": 2,
+          "headline": "Ovo je prava fotka. Kunem se.",
+          "canvas_text": "Pravi šavovi. Prave ruke. Samobor.",
+          "product": "bag_olive_flowers.webp",
+          "sources": [
+            "ig-no-genai",
+            "ig-bio",
+            "brief-products"
+          ],
+          "alt_text": "U programu za crtanje zalijepljena je prava fotografija maslinaste heklane torbe s cvjetićima, označena isprekidanim okvirom. Natpis: Ovo je prava fotka. Kunem se."
+        },
+        {
+          "n": 3,
+          "headline": "cyber monday. samo 30. 11.",
+          "sub": "50 % popusta na odabrane modele.",
+          "sources": [
+            "brief-offer",
+            "ig-bf-until-monday"
+          ],
+          "alt_text": "Crvena riječ POPUST koju djelomično briše gumica, natpis cyber monday, samo 30. 11., 50 % popusta na odabrane modele, i logo Croxet."
+        }
+      ],
+      "caption": "Cyber Monday u Croxetu: 50 % popusta na odabrane modele, samo u ponedjeljak 30. 11. 🖤\n\nOvaj put smo se vratili u devedesete. Heklica ne zna što je AI, ali zna napraviti torbicu koja se ne ponavlja 🧶\n\nKoji su modeli na popustu? Piši mi u DM 💌\n\n⏳ samo 30. 11. 2026.\n🚚 poštarina je besplatna\n🔗 katalog je u biou",
+      "hashtags": [
+        "#croxet",
+        "#cybermonday",
+        "#heklanetorbice",
+        "#handmadeincroatia"
+      ],
+      "caption_sources": [
+        "brief-offer",
+        "ig-no-genai",
+        "ig-unique",
+        "ig-order-dm",
+        "ig-free-shipping",
+        "ig-hashtags"
+      ],
+      "title_en": "The crochet hook doesn't know what AI is. (Cyber Monday)"
+    }
+  ],
+  "revisions": [
+    {
+      "where": "post3 slide 1",
+      "from": "Bez AI-ja. Samo Paint i heklica. (No AI. Just Paint and a crochet hook.)",
+      "to": "Heklica ne zna što je AI. (The crochet hook doesn't know what AI is.)",
+      "why": "the post was made with an AI agent; the claim 'no AI' would be untrue. The joke is now about crochet (handwork, ig-no-genai)."
+    },
+    {
+      "where": "post3 caption",
+      "from": "Ovaj profil i dalje ne podržava generativni AI… (This profile still doesn't support generative AI…)",
+      "to": "Ovaj put smo se vratili u devedesete. (This time we went back to the nineties.)",
+      "why": "posts 1 and 2 have AI backgrounds, so the sentence would be contradictory."
+    },
+    {
+      "where": "post3 caption",
+      "from": "Piši mi u DM i šaljem popis (DM me and I'll send the list)",
+      "to": "Piši mi u DM (DM me)",
+      "why": "the user did not confirm the promise of a list."
+    },
+    {
+      "where": "post3 headline 3",
+      "from": "Cyber Monday. Samo 30. 11.",
+      "to": "cyber monday. samo 30. 11.",
+      "why": "Pixelify Sans: a capital C reads like O."
+    },
+    {
+      "where": "post2 slide 5",
+      "from": "Ruž, ključevi i plan B. Sve stane. (Lipstick, keys and plan B. Everything fits.)",
+      "to": "U ruci clutch, u glavi plan B. (A clutch in your hand, plan B in your head.)",
+      "why": "'everything fits' is a capacity claim without a source."
+    },
+    {
+      "where": "post1 caption",
+      "from": "rese se njišu kad hodaš (the fringes sway as you walk)",
+      "to": "rese su bonus (the fringes are a bonus)",
+      "why": "avoids a claim that is not in the sources."
+    },
+    {
+      "where": "post1 image",
+      "from": "100% reciklirano (100% recycled)",
+      "to": "Od recikliranog materijala. (Made from recycled material.)",
+      "why": "the bio and the brief differ (recycled / cotton tape); no percentage (do_not_use)."
+    },
+    {
+      "where": "post1, post2 caption",
+      "from": "—",
+      "to": "📸 torbica je prava, pozadinu je složio AI (the bag is real, AI made the background)",
+      "why": "the brand says publicly it does not support generative AI (ig-no-genai); the line would be removed if the user replaced the backgrounds with her own photos."
+    },
+    {
+      "where": "post1, post2 – caption",
+      "ai_or_source_suggestion": "the line '📸 torbica je prava, pozadinu je složio AI'",
+      "final": "removed",
+      "why": "the user's decision on 2026-11-28: AI backgrounds (Gemini) without an AI note in the caption"
+    }
+  ],
+  "notes": [
+    "Model names and prices were not used (unknown).",
+    "No bag is shown next to '50 %'; the list of discounted models is available only by DM.",
+    "The 'Svaka torbica 15€' (every bag €15) offer from the story highlight is deliberately not mentioned."
+  ]
+}

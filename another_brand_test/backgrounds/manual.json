@@ -1,0 +1,35 @@
+{
+  "provider": "manual",
+  "tool": "Gemini",
+  "model": "not recorded",
+  "date": "2026-11-28",
+  "prompts": "backgrounds/PROMPTS.md (each image in a new chat)",
+  "notes": "The user generated the images in Gemini and saved them under the names from PROMPTS.md. The actual size is smaller than requested (1264×848 and 848×1264), so they are upscaled when rendering. Reviewed before rendering: no bags, yarn or readable text; on post2_slide5 blurred passers-by are visible through the window.",
+  "images": {
+    "post1_image": {
+      "file": "post1_image.png",
+      "requested": "1024x1536",
+      "actual": "848x1264"
+    },
+    "post2_slide2": {
+      "file": "post2_slide2.png",
+      "requested": "1536x1024",
+      "actual": "1264x848"
+    },
+    "post2_slide3": {
+      "file": "post2_slide3.png",
+      "requested": "1536x1024",
+      "actual": "1264x848"
+    },
+    "post2_slide4": {
+      "file": "post2_slide4.png",
+      "requested": "1536x1024",
+      "actual": "1264x848"
+    },
+    "post2_slide5": {
+      "file": "post2_slide5.png",
+      "requested": "1536x1024",
+      "actual": "1264x848"
+    }
+  }
+}

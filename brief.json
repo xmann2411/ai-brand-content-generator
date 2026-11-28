@@ -1,0 +1,54 @@
+{
+  "phase": 1,
+  "created": "2026-11-26",
+  "note": "Brief answers prepared for the demo (the task says: prepare and submit your own answers and inputs for the demonstration).",
+  "brand": "Dida Boža",
+  "company": "Hermes International d.o.o., Sračinec",
+  "instagram": "https://www.instagram.com/dida_boza/",
+  "website": "https://www.didaboza.hr/",
+  "shop": "https://www.didaboza.hr/ (web shop on the same site)",
+  "why_this_brand": "One of the two brands the task recommends. It has a clear, real story (the owner's grandfather from Vodice), recognisable packaging and products that show naturally through recipes. Its Instagram is polished but has little engagement, so there is room for better content.",
+  "products_to_promote": [
+    {
+      "name": "Ekološki ekstra džem Smokva, 240 g",
+      "url": "https://www.didaboza.hr/hr/proizvodi/ekoloski-dzemovi/ekoloski-dzem-smokva/"
+    },
+    {
+      "name": "Pekmez Šljiva bez dodanog šećera, 240 g",
+      "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/pekmez-sljiva-240/"
+    }
+  ],
+  "audience": "Lovers of home cooking and recipes in Croatia, mostly 25–55, who shop in supermarket chains and the web shop; part of the audience are B2B buyers of gift boxes. (assumption, not brand data)",
+  "goals": [
+    "Post 1: saves (educational recipe carousel)",
+    "Post 2: purchase interest (product feature)",
+    "Post 3: reactions and shares (Black Friday, anti-AI joke)"
+  ],
+  "inspiration": [
+    "the brand's own Instagram (cards with short headlines ending with a full stop, real product photos)",
+    "Win95 Paint look for post 3"
+  ],
+  "constraints": [
+    "logo, jar and label must be accurate: never through the image generator",
+    "no invented properties, prices, discounts or statements by real people",
+    "the specific Black Friday discount is not known"
+  ],
+  "assets": {
+    "logo": "assets/logo.png",
+    "jars": [
+      "assets/jar_fig_240.png",
+      "assets/jar_fig_240_alt.png",
+      "assets/jar_plum_240.png"
+    ],
+    "sources": {
+      "assets/logo.png": "https://www.didaboza.hr/site/assets/files/2152/dida-boza---logo---color-s-dalmatia-ispod.png",
+      "assets/jar_fig_240.png": "https://www.didaboza.hr/site/assets/files/1053/ekoloski_dzem_smokva_240g__3.png",
+      "assets/jar_plum_240.png": "https://www.didaboza.hr/site/assets/files/1838/wsljiva-db-240g-packshot.png",
+      "assets/jar_fig_240_alt.png": "https://www.didaboza.hr/site/assets/files/1144/ekoloski_dzem_dida_boza_smokva_240.png"
+    },
+    "downloaded": "2026-11-28, with permission"
+  },
+  "deadline": "2026-11-29 23:59",
+  "date_check": "Black Friday 2026 was on 27 Nov. Decision: post 3 is delivered as a demo for that day; the copy also works for Black Weekend / Cyber Monday on 30 Nov.",
+  "language_note": "Product names are quoted in Croatian, as on the labels."
+}

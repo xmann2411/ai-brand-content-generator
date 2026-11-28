@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "check": "All images exist and are 1080x1350",
+      "ok": true,
+      "detail": "10 images"
+    },
+    {
+      "check": "Captions: exist, match copy.json, ≤2200 characters, ≤30 hashtags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Claims: each has a source, no forbidden wording",
+      "ok": true,
+      "detail": "no problems"
+    },
+    {
+      "check": "Logo and products come only from assets/ and are listed in plan.json → assets_required",
+      "ok": true,
+      "detail": "bag_burgundy_grey_cream.webp, bag_cream_handle.webp, bag_fringe_brown_stripes.webp, bag_fringe_darkgreen_stripes.webp, bag_olive_flowers.webp, bag_red_chain.webp, bag_taupe_sticker.webp, clutch_burgundy.webp, clutch_peach.webp, logo.jpg"
+    },
+    {
+      "check": "AI backgrounds are used only as backgrounds (backgrounds/), not from the test folder",
+      "ok": true,
+      "detail": "5/5: post1_image.png, post2_slide2.png, post2_slide3.png, post2_slide4.png, post2_slide5.png"
+    },
+    {
+      "check": "Origin of the AI backgrounds recorded",
+      "ok": true,
+      "detail": "manual: Gemini 2026-11-28"
+    },
+    {
+      "check": "Palette in code (common.js) is recorded in the plan (plan.json → palette)",
+      "ok": true,
+      "detail": "8 colours"
+    },
+    {
+      "check": "Colours in posts 1 and 2 come from the brand palette",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Fonts come from common.js (EB Garamond, Lora, Open Sans, Patrick Hand, Pixelify Sans, Times New Roman, VT323)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Text contrast ≥ WCAG AA",
+      "ok": true,
+      "detail": "headlines and lines 14.2, labels and bag description 5.5, badge number 4.2, call to action 10.4, call to action 6.5, signature 14.2, Paint 21.0, Paint 8.6, Paint 4.0"
+    },
+    {
+      "check": "Smallest visible text ≥ 24 px (≈ 8.6 pt on a phone)",
+      "ok": true,
+      "detail": "smallest 24 px ≈ 8.6 pt on a 390 px screen (post2_slide1.html: \"1/6\")"
+    }
+  ],
+  "assets": {
+    "logo.jpg": {
+      "url": "user (brief.json → assets.sources, 2026-11-28)",
+      "sha256": "c34b9a998bf31066"
+    },
+    "bag_fringe_brown_stripes.webp": {
+      "url": "user (brief.json)",
+      "sha256": "ad7c4f6732ec22a8"
+    },
+    "bag_fringe_darkgreen_stripes.webp": {
+      "url": "user (brief.json)",
+      "sha256": "2870d0f94b193b56"
+    },
+    "bag_red_chain.webp": {
+      "url": "user (brief.json)",
+      "sha256": "356524512f209bcd"
+    },
+    "bag_olive_flowers.webp": {
+      "url": "user (brief.json)",
+      "sha256": "4f93e386a0412707"
+    },
+    "clutch_peach.webp": {
+      "url": "user (brief.json)",
+      "sha256": "5b45900a4469f59d"
+    },
+    "clutch_burgundy.webp": {
+      "url": "user (brief.json)",
+      "sha256": "4651efffe3066b53"
+    },
+    "bag_cream_handle.webp": {
+      "url": "user (brief.json)",
+      "sha256": "783343ec5e7d9afc"
+    },
+    "bag_burgundy_grey_cream.webp": {
+      "url": "user (brief.json)",
+      "sha256": "f5181cbdba1b9d92"
+    },
+    "bag_taupe_sticker.webp": {
+      "url": "user (brief.json)",
+      "sha256": "ba4db60f87abc1ee"
+    }
+  }
+}

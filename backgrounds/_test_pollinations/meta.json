@@ -1,0 +1,13 @@
+{
+  "post1_slide2": {
+    "provider": "pollinations",
+    "model": "pollinations-classic",
+    "size": "936x624",
+    "seed": 42,
+    "url": "https://image.pollinations.ai/prompt/Editorial%20food%20photography%2C%20photorealistic%2C%20natural%20daylight%2C%20warm%20Mediterranean%20tones%2C%20rustic%20Dalmatian%20table%2C%20shallow%20depth%20of%20field%2C%20soft%20shadows%2C%20high%20detail.%20A%20wooden%20cheese%20board%20on%20a%20light%20stone%20table%2C%20seen%20from%20a%2045%20degree%20angle%3A%20aged%20cheese%2C%20goat%20cheese%2C%20a%20wedge%20of%20blue%20cheese%2C%20thin%20slices%20of%20prosciutto%20folded%20loosely%2C%20walnuts%2C%20two%20fresh%20figs%20cut%20in%20half%2C%20a%20small%20ceramic%20bowl%20of%20dark%20golden%20fig%20jam%20in%20the%20centre.%20Keep%20the%20lower%20right%20quarter%20of%20the%20frame%20calm%20and%20empty.%20Strictly%20no%20text%2C%20no%20letters%2C%20no%20numbers%2C%20no%20labels%2C%20no%20logos%2C%20no%20brand%20names%2C%20no%20jars%2C%20no%20glass%20containers%2C%20no%20bottles%2C%20no%20packaging%2C%20no%20people%2C%20no%20hands.?width=936&height=624&seed=42",
+    "file": "post1_slide2.jpg",
+    "prompt": "Editorial food photography, photorealistic, natural daylight, warm Mediterranean tones, rustic Dalmatian table, shallow depth of field, soft shadows, high detail. A wooden cheese board on a light stone table, seen from a 45 degree angle: aged cheese, goat cheese, a wedge of blue cheese, thin slices of prosciutto folded loosely, walnuts, two fresh figs cut in half, a small ceramic bowl of dark golden fig jam in the centre. Keep the lower right quarter of the frame calm and empty. Strictly no text, no letters, no numbers, no labels, no logos, no brand names, no jars, no glass containers, no bottles, no packaging, no people, no hands.",
+    "created": "2026-11-28T13:48:44.602Z",
+    "seconds": 48
+  }
+}

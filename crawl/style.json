@@ -1,0 +1,309 @@
+{
+  "website": "https://www.didaboza.hr/",
+  "css": [
+    "https://www.didaboza.hr/site/assets/aiom/css_01ee219206efea9ff6e26a8521ef99b2.css",
+    "https://www.didaboza.hr/site/templates/styles/print.css"
+  ],
+  "logos": {
+    "https://www.didaboza.hr/site/templates/svg/Dida-BOZA-logo-o.svg": [
+      "#a97321",
+      "#f2e5a8"
+    ]
+  },
+  "brand_colors": [
+    {
+      "hex": "#ec6816",
+      "count": 17,
+      "used_in": [
+        "#promo-apply",
+        ".basket-gratis",
+        ".blink i",
+        ".btn-clear",
+        ".btn-fill"
+      ]
+    },
+    {
+      "hex": "#4a4a4a",
+      "count": 13,
+      "used_in": [
+        ".qtip-jtools .qtip-content",
+        ".qtip-jtools .qtip-titlebar",
+        ".qtip-youtube",
+        ".qtip-youtube .qtip-content",
+        ".qtip-youtube .qtip-titlebar"
+      ]
+    },
+    {
+      "hex": "#471602",
+      "count": 13,
+      "used_in": [
+        ".home-products-title",
+        ".product-item h2",
+        ".product-item-package",
+        ".product-item-short",
+        ".product-package"
+      ]
+    },
+    {
+      "hex": "#688c61",
+      "count": 11,
+      "used_in": [
+        "#cconsent-bar",
+        "#cconsent-bar a",
+        "#cconsent-bar a:hover",
+        "#cconsent-modal .ccm__footer button",
+        ".additional-info a:hover p.additional-info-title i"
+      ]
+    },
+    {
+      "hex": "#232323",
+      "count": 8,
+      "used_in": [
+        ".qtip-jtools",
+        ".qtip-jtools .qtip-content"
+      ]
+    },
+    {
+      "hex": "#3a79b8",
+      "count": 8,
+      "used_in": [
+        ".qtip-tipped .qtip-titlebar"
+      ]
+    },
+    {
+      "hex": "#ff722d",
+      "count": 8,
+      "used_in": [
+        ".additional-info a:hover p.additional-info-title",
+        ".products-nav div.selected a",
+        ".side-2>.side-nav-wrapper>ul>li.expanded>a",
+        ".side-2>.side-nav-wrapper>ul>li.selected>a",
+        ".side-2>.side-nav-wrapper>ul>li>ul>li.selected>a"
+      ]
+    },
+    {
+      "hex": "#717171",
+      "count": 7,
+      "used_in": [
+        ".qtip-jtools",
+        ".qtip-jtools .qtip-titlebar"
+      ]
+    },
+    {
+      "hex": "#2e629d",
+      "count": 7,
+      "used_in": [
+        ".qtip-tipped .qtip-titlebar"
+      ]
+    },
+    {
+      "hex": "#73665a",
+      "count": 7,
+      "used_in": [
+        ".additional-info a",
+        ".cijena-old",
+        ".content",
+        ".form-element-2",
+        ".lowest-price-30"
+      ]
+    },
+    {
+      "hex": "#efe3a4",
+      "count": 6,
+      "used_in": [
+        ".login a",
+        ".modal-title",
+        ".newsletter-wrapper-footer p",
+        ".newsletter-wrapper-footer span",
+        "nav ul li a"
+      ]
+    },
+    {
+      "hex": "#0d77b6",
+      "count": 6,
+      "used_in": [
+        ".basket-discount,.win",
+        ".cbp-spmenu h3",
+        ".extra-notice-inner--discount",
+        ".gift-supertitle",
+        ".oblak4"
+      ]
+    },
+    {
+      "hex": "#d6e9c6",
+      "count": 5,
+      "used_in": [
+        ".alert-success",
+        ".panel-success",
+        ".panel-success>.panel-footer+.panel-collapse>.panel-body",
+        ".panel-success>.panel-heading",
+        ".panel-success>.panel-heading+.panel-collapse>.panel-body"
+      ]
+    },
+    {
+      "hex": "#bce8f1",
+      "count": 5,
+      "used_in": [
+        ".alert-info",
+        ".panel-info",
+        ".panel-info>.panel-footer+.panel-collapse>.panel-body",
+        ".panel-info>.panel-heading",
+        ".panel-info>.panel-heading+.panel-collapse>.panel-body"
+      ]
+    },
+    {
+      "hex": "#faebcc",
+      "count": 5,
+      "used_in": [
+        ".alert-warning",
+        ".panel-warning",
+        ".panel-warning>.panel-footer+.panel-collapse>.panel-body",
+        ".panel-warning>.panel-heading",
+        ".panel-warning>.panel-heading+.panel-collapse>.panel-body"
+      ]
+    },
+    {
+      "hex": "#ebccd1",
+      "count": 5,
+      "used_in": [
+        ".alert-danger",
+        ".panel-danger",
+        ".panel-danger>.panel-footer+.panel-collapse>.panel-body",
+        ".panel-danger>.panel-heading",
+        ".panel-danger>.panel-heading+.panel-collapse>.panel-body"
+      ]
+    },
+    {
+      "hex": "#ff4900",
+      "count": 5,
+      "used_in": [
+        ".btn-fill",
+        ".btn-fill-inverse",
+        ".cijena",
+        ".product-description ul li.selected"
+      ]
+    },
+    {
+      "hex": "#bbd8d0",
+      "count": 5,
+      "used_in": [
+        "#total",
+        ".mobile-langs p",
+        ".shop-nav p a,.shop-nav a",
+        ".superuser-info"
+      ]
+    },
+    {
+      "hex": "#449d44",
+      "count": 4,
+      "used_in": [
+        ".btn-success:active,.btn-success.active,.open>.dropdown-togg",
+        ".btn-success:focus,.btn-success.focus",
+        ".btn-success:hover",
+        ".label-success[href]:hover,.label-success[href]:focus"
+      ]
+    },
+    {
+      "hex": "#31b0d5",
+      "count": 4,
+      "used_in": [
+        ".btn-info:active,.btn-info.active,.open>.dropdown-toggle.btn",
+        ".btn-info:focus,.btn-info.focus",
+        ".btn-info:hover",
+        ".label-info[href]:hover,.label-info[href]:focus"
+      ]
+    },
+    {
+      "hex": "#ec971f",
+      "count": 4,
+      "used_in": [
+        ".btn-warning:active,.btn-warning.active,.open>.dropdown-togg",
+        ".btn-warning:focus,.btn-warning.focus",
+        ".btn-warning:hover",
+        ".label-warning[href]:hover,.label-warning[href]:focus"
+      ]
+    },
+    {
+      "hex": "#c9302c",
+      "count": 4,
+      "used_in": [
+        ".btn-danger:active,.btn-danger.active,.open>.dropdown-toggle",
+        ".btn-danger:focus,.btn-danger.focus",
+        ".btn-danger:hover",
+        ".label-danger[href]:hover,.label-danger[href]:focus"
+      ]
+    },
+    {
+      "hex": "#444444",
+      "count": 4,
+      "used_in": [
+        ".navbar-inverse .btn-link[disabled]:hover,fieldset[disabled]",
+        ".navbar-inverse .navbar-nav .open .dropdown-menu>.disabled>a",
+        ".navbar-inverse .navbar-nav>.disabled>a,.navbar-inverse .nav",
+        ".qtip-dark .qtip-icon"
+      ]
+    },
+    {
+      "hex": "#f1d031",
+      "count": 4,
+      "used_in": [
+        ".basket-notice",
+        ".basket-notice:before",
+        ".extra-notice",
+        ".qtip-default"
+      ]
+    },
+    {
+      "hex": "#ffffa3",
+      "count": 4,
+      "used_in": [
+        ".basket-notice",
+        ".basket-notice:after",
+        ".extra-notice",
+        ".qtip-default"
+      ]
+    }
+  ],
+  "fonts": [
+    [
+      "Lora",
+      44
+    ],
+    [
+      "Open Sans",
+      18
+    ],
+    [
+      "Patrick Hand",
+      6
+    ],
+    [
+      "Helvetica Neue",
+      3
+    ],
+    [
+      "Great Vibes",
+      2
+    ],
+    [
+      "Glyphicons Halflings",
+      2
+    ],
+    [
+      "inherit",
+      2
+    ],
+    [
+      "serif",
+      2
+    ],
+    [
+      "Trebuchet MS",
+      2
+    ],
+    [
+      "sans-serif",
+      1
+    ]
+  ]
+}

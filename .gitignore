@@ -1,0 +1,20 @@
+# dependencies, build output and secrets
+node_modules/
+build/
+.env
+__pycache__/
+
+# Third-party content that is not redistributed in this public repo.
+# Re-create it locally: `python crawl/scripts/crawl.py` (+ retry.py, more.py, main.py)
+# and `python scripts/download_assets.py`.
+crawl/html/
+crawl/txt/
+crawl/main/
+crawl/assets/
+crawl/all_main.txt
+assets/*.png
+
+# same rules for the second-brand test
+another_brand_test/node_modules/
+another_brand_test/build/
+another_brand_test/.env

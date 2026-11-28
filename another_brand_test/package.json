@@ -1,0 +1,21 @@
+{
+  "name": "ai-brand-content-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI recipe for three Instagram posts (brief → analysis → plan → copy → visuals → QA)",
+  "scripts": {
+    "assets": "python scripts/download_assets.py",
+    "backgrounds": "node src/backgrounds.js",
+    "render": "node src/render.js",
+    "check": "python scripts/check_copy.py",
+    "qa": "python scripts/qa.py",
+    "pdf": "node scripts/build_pdf.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}

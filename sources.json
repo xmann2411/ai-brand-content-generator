@@ -1,0 +1,442 @@
+{
+  "checked_at": "2026-11-26",
+  "brand": "Dida Boža",
+  "instagram": "https://www.instagram.com/dida_boza/",
+  "website": "https://www.didaboza.hr/",
+  "facts": [
+    {
+      "id": "story-real-person",
+      "status": "verified",
+      "claim": "Dida Boža is a real person, the grandfather of the owner of Hermes International, born in Vodice; all his life he grew figs, olives and grapes for wine.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/prica-o-dida-bozi/",
+      "use_in": [
+        "post1",
+        "post3"
+      ]
+    },
+    {
+      "id": "story-character",
+      "status": "verified",
+      "claim": "He was happy, sociable and always smiling; despite hard work he never complained.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/prica-o-dida-bozi/",
+      "use_in": [
+        "post3"
+      ]
+    },
+    {
+      "id": "logo-real-dida",
+      "status": "verified",
+      "claim": "The logo is an illustration based on the real Dida Boža.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/je-li-osoba-na-vasem-logotipu-ilustracija-stvarnog-dide-boze/",
+      "use_in": []
+    },
+    {
+      "id": "quote-priroda",
+      "status": "verified",
+      "claim": "The brand attributes the saying \"Priroda je u najmanjemu najveća\" (nature is greatest in the smallest things) to Dida.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/tko-je-dida-boza/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "hand-opened-figs",
+      "status": "verified",
+      "claim": "Every fig is opened and checked by hand.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/zdravo-nesvakidasnje/rukom-birane-smokve/",
+      "use_in": [
+        "post1",
+        "post3"
+      ]
+    },
+    {
+      "id": "fig-first-product",
+      "status": "verified",
+      "claim": "Fig is the first product, the inspiration for the rest of the range and the winner of many awards.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/prica-o-dida-bozi/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "fig-awards",
+      "status": "verified",
+      "claim": "Fig jam: gold medal at the Fancy Food Show New York 2004; best in a blind tasting of 10 fig jams (San Francisco Chronicle 2006); Superior Taste Award 2019, 2 stars.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/nagrade-i-priznanja/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "fig-name-label",
+      "status": "verified",
+      "claim": "Label: \"Ekološki ekstra džem Smokva\", Fig spread, 240 g, EKOLOŠKI / Organic, Dalmatia.",
+      "url": "https://www.didaboza.hr/site/assets/files/1053/ekoloski_dzem_smokva_240g__3.png",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "fig-fruit-content",
+      "status": "verified",
+      "claim": "Made from 65 g of fruit per 100 g of product; fig and sugar from organic farming.",
+      "url": "https://www.didaboza.hr/hr/proizvodi/ekoloski-dzemovi/ekoloski-dzem-smokva/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "fig-uses",
+      "status": "verified",
+      "claim": "Official serving ideas: croissant, toast, bruschetta, pizza with prosciutto, cured meats, sauces with game, stuffing for chicken/turkey, glaze for roast meat, cake filling.",
+      "url": "https://www.didaboza.hr/hr/proizvodi/ekoloski-dzemovi/ekoloski-dzem-smokva/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "fig-cheeses",
+      "status": "verified",
+      "claim": "Recommended cheeses: creamy, aged, blue, sharp goat and sheep cheese, fresh cheese, curd cheese, mascarpone, ricotta.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/koje-sireve-preporucujete-uz-dzem-od-smokve/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "recipe-brie",
+      "status": "verified",
+      "claim": "Brie cake: 4 large spoons of fig jam, 200 g brie, a small glass of walnuts; cut the cheese, spread with jam, sprinkle with walnuts, serve cold.",
+      "url": "https://www.didaboza.hr/hr/recepti/brie-torta/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "pancakes-blog",
+      "status": "verified",
+      "claim": "Add Dida Boža eco jams to crêpes and sprinkle with nuts.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/aktualno/dida-bozin-dorucak/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "plum-label",
+      "status": "verified",
+      "claim": "Label: PEKMEZ Šljiva, BEZ DODANOG ŠEĆERA | NO ADDED SUGAR, PRIRODNI PROIZVOD (natural product), Plum spread, 240 g.",
+      "url": "https://www.didaboza.hr/site/assets/files/1838/wsljiva-db-240g-packshot.png",
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "plum-ingredients",
+      "status": "verified",
+      "claim": "Ingredients: plum. Contains naturally occurring sugars (\"Sadrži prirodno prisutne šećere\"). Made from 300 g of fruit per 100 g of product.",
+      "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/pekmez-sljiva-240/",
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "plum-not-eco",
+      "status": "verified",
+      "claim": "The plum spread is not an organic (eco) product.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/koja-je-razlika-izmedju-ekoloskih-i-ekstra-konvencionalnih-dzemova/",
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "plum-uses",
+      "status": "verified",
+      "claim": "Official serving ideas: bread, pastries, crêpes, dough dumplings, goat and sheep cheese, muesli and yogurt, vanilla ice cream, marinades, game and roast meat.",
+      "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/pekmez-sljiva-240/",
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "plum-sizes",
+      "status": "verified",
+      "claim": "Pack sizes 240 g and 650 g.",
+      "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/",
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "where-to-buy",
+      "status": "verified",
+      "claim": "Web shop didaboza.hr; Konzum, Spar/Interspar, Tommy, Plodine, Studenac, Kaufland, Metro, Bipa, Biovega and others; Gift shop Vodice (the list applies to the range, not per product).",
+      "url": "https://www.didaboza.hr/hr/gdje-kupiti/",
+      "use_in": [
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "brand-colors",
+      "status": "verified",
+      "claim": "Colours: #263522, #2d4227, #a87320, #A97321, #F2E5A8, #efe3a4, #efebe7, #f1e6db, #471602, #73665a, #ec6816, #688c61.",
+      "url": "https://www.didaboza.hr/site/assets/aiom/css_01ee219206efea9ff6e26a8521ef99b2.css",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "brand-fonts",
+      "status": "verified",
+      "claim": "Fonts: Lora (headlines), Open Sans (body), Patrick Hand (handwritten accents).",
+      "url": "https://www.didaboza.hr/site/assets/aiom/css_01ee219206efea9ff6e26a8521ef99b2.css",
+      "use_in": [
+        "post1",
+        "post2"
+      ]
+    },
+    {
+      "id": "logo-files",
+      "status": "verified",
+      "claim": "Official logo: PDF and PNG from the 'O tvrtki' (About the company) page.",
+      "url": "https://www.didaboza.hr/site/assets/files/2152/dida-boza---logo---color-s-dalmatia-ispod.png",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "plum-hit-winter",
+      "status": "assumption",
+      "claim": "\"Hit zime\" (hit of the winter) is a creative frame based on the winter dishes from the official list, not sales data.",
+      "url": null,
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "ig-colors",
+      "status": "verified",
+      "claim": "Instagram cards: olive #56652c, wine #a2182f/#a41a3b, cream #fbf4e4, brown text #48301e (sampled from the post images).",
+      "url": "https://www.instagram.com/dida_boza/p/DeJqH4rtQnL/",
+      "use_in": [
+        "post1",
+        "post2"
+      ]
+    },
+    {
+      "id": "ig-headline-style",
+      "status": "verified",
+      "claim": "Headlines are a bold serif in short sentences ending with a full stop ('Nar. Bez šećera.', 'Smokva. S čilijem.'), with a small upper-case label above.",
+      "url": "https://www.instagram.com/dida_boza/p/DfKrt_sjYuw/",
+      "use_in": [
+        "post1",
+        "post2"
+      ]
+    },
+    {
+      "id": "ig-format",
+      "status": "verified",
+      "claim": "Posts are 4:5, mostly carousels.",
+      "url": "https://www.instagram.com/dida_boza/",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-hashtags",
+      "status": "verified",
+      "claim": "Always #didaboza plus 1–5 topical hashtags.",
+      "url": "https://www.instagram.com/dida_boza/p/DfmivSajZ7v/",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-real-man",
+      "status": "verified",
+      "claim": "The brand writes: 'Iza svake naše tegle stoji jedan stvaran čovjek.' (Behind every jar of ours stands a real man.)",
+      "url": "https://www.instagram.com/dida_boza/p/DeJqH4rtQnL/",
+      "use_in": [
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-low-engagement",
+      "status": "verified",
+      "claim": "The brand's own posts have no comments; the collab reel with @croatia_instagram has 215 likes and 8 comments.",
+      "url": "https://www.instagram.com/croatia_instagram/reel/DfFC_jDox-9/",
+      "use_in": []
+    },
+    {
+      "id": "plum-25-fruits",
+      "status": "verified",
+      "claim": "Green badge on the plum spread label (240 g): \"25 PLODOVA ŠLJIVE\" (25 plums). Read from the packshot and confirmed by Karla on the real jar on 2026-11-28.",
+      "url": "https://www.didaboza.hr/site/assets/files/1838/wsljiva-db-240g-packshot.png",
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "brie-tastings",
+      "status": "verified",
+      "claim": "At in-store tastings the brand often offers the Brie cake with fig jam.",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/na-degustacijama-u-trgovinama-cesto-imate-tortu-od-briea-sa-dzemom-od-smokava-kako-se-ona-priprema/",
+      "use_in": [
+        "post1"
+      ]
+    }
+  ],
+  "do_not_use": [
+    {
+      "claim": "smanjuje krvni tlak / vitamini / 74 kcal (lowers blood pressure / vitamins / 74 kcal)",
+      "reason": "health claim about fresh figs",
+      "url": "https://www.didaboza.hr/hr/o-dida-bozi/prica-o-dida-bozi/"
+    },
+    {
+      "claim": "pogodna za dijabetičare (suitable for diabetics)",
+      "reason": "health claim",
+      "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/sljiva-bez-secera-650g/"
+    },
+    {
+      "claim": "bez šećera (sugar-free)",
+      "reason": "the label says 'bez dodanog šećera' (no added sugar); 37 g of sugar per 100 g",
+      "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/pekmez-sljiva-240/"
+    },
+    {
+      "claim": "100% organski (100% organic)",
+      "reason": "not true for the whole range",
+      "url": "https://www.didaboza.hr/hr/naslovna/"
+    },
+    {
+      "claim": "akcija -20% na šljivu (-20% sale on plum)",
+      "reason": "current price, not a Black Friday offer",
+      "url": "https://www.didaboza.hr/hr/proizvodi/akcija/"
+    },
+    {
+      "claim": "Nar. Bez šećera. (Pomegranate. Sugar-free.)",
+      "reason": "the website says 'bez dodanih šećera' (no added sugars); we stick to the label wording",
+      "url": "https://www.instagram.com/dida_boza/p/DeBw199jX6r/"
+    },
+    {
+      "claim": "bez glutena i konzervansa (gluten- and preservative-free) for fig with orange",
+      "reason": "the product page states it only for fig with chilli and Jaffa",
+      "url": "https://www.instagram.com/dida_boza/p/DfAWJ-4jdN3/"
+    }
+  ],
+  "unavailable": [
+    "PDF catalogues and the CSV price list (not opened)",
+    "dzem.hr, didaboza-house.com, the /en/ and /de/ versions",
+    "Instagram: without logging in only the last 12 posts are visible; likes are mostly hidden; stories and older reels were not reviewed"
+  ],
+  "instagram_checked": {
+    "date": "2026-11-26",
+    "logged_in": false,
+    "visible_posts": 12,
+    "followers": 8298,
+    "following": 808,
+    "bio": "Dalmatinska tradicija, napravljena za danas. Ekološki džemovi · Ekološki sokovi · Slani program. Ekološki od prvog dana. 🌿",
+    "highlights": [
+      "Poklon paketi",
+      "Eko sokovi",
+      "EKO",
+      "SMOKVA"
+    ],
+    "posts": [
+      {
+        "date": "2026-11-25",
+        "format": "carousel",
+        "topic": "B2B gift box 'Delicije'",
+        "url": "https://www.instagram.com/dida_boza/p/DgKDQIFR73N/",
+        "likes": 13,
+        "comments": 0
+      },
+      {
+        "date": "2026-11-24",
+        "format": "image",
+        "topic": "B2B gift box 'Okus tradicije'",
+        "url": "https://www.instagram.com/dida_boza/p/DgHedJVB5Es/",
+        "comments": 0
+      },
+      {
+        "date": "2026-11-20",
+        "format": "carousel",
+        "topic": "gift boxes",
+        "url": "https://www.instagram.com/dida_boza/p/Df-EKwWCrzo/",
+        "comments": 0
+      },
+      {
+        "date": "2026-11-16",
+        "format": "carousel",
+        "topic": "B2B gift box 'Gourmet'",
+        "url": "https://www.instagram.com/dida_boza/p/Dfz3L6wDVNz/",
+        "comments": 0
+      },
+      {
+        "date": "2026-11-11",
+        "format": "carousel",
+        "topic": "box 'Smokva & Sir' (fig & cheese)",
+        "url": "https://www.instagram.com/dida_boza/p/DfmivSajZ7v/",
+        "comments": 0
+      },
+      {
+        "date": "2026-11-09",
+        "format": "carousel",
+        "topic": "announcement of the Christmas collection",
+        "url": "https://www.instagram.com/dida_boza/p/DfhnWyUDTD3/",
+        "comments": 0
+      },
+      {
+        "date": "2026-10-29",
+        "format": "reel (collab @croatia_instagram)",
+        "topic": "Jaffa",
+        "url": "https://www.instagram.com/croatia_instagram/reel/DfFC_jDox-9/",
+        "likes": 215,
+        "comments": 8
+      },
+      {
+        "date": "2026-11-04",
+        "format": "carousel",
+        "topic": "Autumn sale -20% code JESEN20 until 15 Nov",
+        "url": "https://www.instagram.com/dida_boza/p/DfUq7JdDflN/",
+        "comments": 0
+      },
+      {
+        "date": "2026-10-06",
+        "format": "image",
+        "topic": "Dida quote 'Priroda je u najmanjemu najveća.'",
+        "url": "https://www.instagram.com/dida_boza/p/DeJqH4rtQnL/",
+        "comments": 0
+      },
+      {
+        "date": "2026-10-03",
+        "format": "carousel",
+        "topic": "pomegranate juice",
+        "url": "https://www.instagram.com/dida_boza/p/DeBw199jX6r/",
+        "comments": 0
+      },
+      {
+        "date": "2026-10-27",
+        "format": "carousel",
+        "topic": "fig with orange, crêpes",
+        "url": "https://www.instagram.com/dida_boza/p/DfAWJ-4jdN3/",
+        "comments": 0
+      },
+      {
+        "date": "2026-10-31",
+        "format": "carousel",
+        "topic": "fig with chilli",
+        "url": "https://www.instagram.com/dida_boza/p/DfKrt_sjYuw/",
+        "comments": 0
+      }
+    ],
+    "note": "bio and highlights are quoted in the original Croatian"
+  }
+}

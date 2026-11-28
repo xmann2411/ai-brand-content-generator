@@ -1,0 +1,267 @@
+{
+  "phase": 4,
+  "created": "2026-11-28",
+  "inputs": [
+    "plan.json (odobren 28. 11. 2026.)",
+    "sources.json",
+    "analysis.md"
+  ],
+  "language": "hr",
+  "voice": "warm, family, Dalmatian; informal 'ti'; short sentences ending with a full stop in headlines",
+  "posts": [
+    {
+      "id": "post1",
+      "label": "Post 1",
+      "format": "carousel, 6 slides, 1080x1350",
+      "goal": "saves",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "label": "EKOLOŠKI DŽEM · 240 G",
+          "headline": "Jedna smokva. Četiri recepta.",
+          "sub": "Nagrađivani džem od smokve, naš prvi proizvod.",
+          "hint": "Listaj →",
+          "alt_text": "Staklenka Dida Boža ekološkog džema od smokve na krem pozadini s naslovom Jedna smokva. Četiri recepta.",
+          "sources": [
+            "fig-first-product",
+            "fig-awards",
+            "fig-name-label"
+          ]
+        },
+        {
+          "n": 2,
+          "type": "recipe",
+          "label": "RECEPT 1 · ZA DRUŽENJE",
+          "headline": "Smokva. Sir. Pršut.",
+          "steps": [
+            "Na dasku složi zreli sir, kozji sir i sir s plemenitom plijesni.",
+            "Dodaj tanke ploške pršuta i šaku oraha.",
+            "U sredinu stavi zdjelicu džema od smokve."
+          ],
+          "tip": "Smokva voli i svježi sir, skutu, mascarpone i ricottu.",
+          "alt_text": "Drvena daska sa sirevima, pršutom, orasima i svježim smokvama, uz staklenku džema od smokve.",
+          "sources": [
+            "fig-cheeses",
+            "fig-uses"
+          ]
+        },
+        {
+          "n": 3,
+          "type": "recipe",
+          "label": "RECEPT 2 · S NAŠIH DEGUSTACIJA",
+          "headline": "Brie torta. Za 5 minuta.",
+          "steps": [
+            "Ohlađeni brie (200 g) prereži vodoravno napola.",
+            "Premaži ga s 4 velike žlice džema od smokve.",
+            "Pospi malom čašom nasjeckanih oraha i posluži hladno."
+          ],
+          "alt_text": "Brie sir prerezan napola, premazan džemom od smokve i posut orasima, uz staklenku džema.",
+          "sources": [
+            "recipe-brie",
+            "brie-tastings"
+          ]
+        },
+        {
+          "n": 4,
+          "type": "recipe",
+          "label": "RECEPT 3 · ZA DORUČAK",
+          "headline": "Palačinke. Nedjeljno jutro.",
+          "steps": [
+            "Ispeci tanke palačinke po svom receptu.",
+            "Svaku premaži žlicom džema od smokve.",
+            "Savij, pospi nasjeckanim orasima i posluži toplo."
+          ],
+          "alt_text": "Složene palačinke s džemom od smokve i orasima, šalica kave i staklenka džema od smokve.",
+          "sources": [
+            "pancakes-blog"
+          ]
+        },
+        {
+          "n": 5,
+          "type": "recipe",
+          "label": "RECEPT 4 · ZA BLAGDANSKI STOL",
+          "headline": "Glazura. Za blagdansko pečenje.",
+          "steps": [
+            "Peci piletinu ili svinjetinu kao inače, gotovo do kraja.",
+            "Premaži je s 3–4 žlice džema od smokve.",
+            "Vrati u pećnicu na još 10 minuta da se glazura zapeče."
+          ],
+          "alt_text": "Sjajno glazirano pečenje na drvenoj dasci s ružmarinom i krumpirom, uz staklenku džema od smokve.",
+          "sources": [
+            "fig-uses"
+          ]
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "headline": "Spremi za kasnije.",
+          "sub": "Sljedeći put kad otvoriš teglu, imaš četiri ideje.",
+          "accent": "„Priroda je u najmanjemu najveća.” – Dida",
+          "footer": "didaboza.hr",
+          "alt_text": "Maslinasta pozadina s porukom Spremi za kasnije, ikonom za spremanje i logotipom Dida Boža.",
+          "sources": [
+            "quote-priroda"
+          ]
+        }
+      ],
+      "caption": "Jedna tegla, četiri ideje. 🧡\n\nDžem od smokve naš je prvi proizvod i s njim je sve počelo. Nagrađivan je u SAD-u i Bruxellesu, ali najdraži nam je kad završi na stolu.\n\nUz sir i pršut, u Brie torti s naših degustacija, u nedjeljnim palačinkama ili kao glazura za blagdansko pečenje. Koji prvi probaš?\n\n📌 Spremi objavu da ti ideje budu pri ruci.\n🛒 didaboza.hr",
+      "hashtags": [
+        "#didaboza",
+        "#smokva",
+        "#dzemodsmokve",
+        "#recepti"
+      ],
+      "caption_sources": [
+        "fig-first-product",
+        "fig-awards",
+        "fig-uses",
+        "fig-cheeses",
+        "recipe-brie",
+        "pancakes-blog",
+        "brie-tastings"
+      ],
+      "notes": [
+        "The Brie cake is the brand's official recipe (recipe-brie); 'S naših degustacija' (from our tastings) comes from the FAQ (the brand offers it at tastings).",
+        "Recipes 1, 3 and 4 are ideas the brand recommends (fig-uses, fig-cheeses, pancakes-blog); we wrote the specific steps."
+      ]
+    },
+    {
+      "id": "post2",
+      "label": "Post 2",
+      "format": "single image, 1080x1350",
+      "goal": "purchase interest",
+      "image": {
+        "label": "PEKMEZ · 240 G · BEZ DODANOG ŠEĆERA",
+        "headline": "Didina šljiva. Za hladne dane.",
+        "fact_line": "25 plodova šljive u jednoj tegli.",
+        "fine_print": "Sadrži prirodno prisutne šećere.",
+        "footer": "didaboza.hr",
+        "alt_text": "Staklenka Dida Boža pekmeza od šljiva bez dodanog šećera na drvenom stolu uz šalicu čaja, deku i palačinke, u zimskom svjetlu.",
+        "sources": [
+          "plum-label",
+          "plum-25-fruits",
+          "plum-ingredients"
+        ]
+      },
+      "caption": "Kad zahladi, na stol ide šljiva. ❄️\n\nNaš pekmez od šljiva nema dodanog šećera, a u sastavu ima samo jedno: šljivu. U 100 g pekmeza je 300 g šljiva, a u jednoj tegli od 240 g čak 25 plodova. Sadrži prirodno prisutne šećere.\n\nProbaj ga u palačinkama, u okruglicama od tijesta, uz kozji sir ili uz pečenje i divljač.\n\n🛒 Naruči na didaboza.hr ili na stranici Gdje kupiti potraži najbližu trgovinu.",
+      "hashtags": [
+        "#didaboza",
+        "#pekmez",
+        "#sljiva",
+        "#zimskidorucak"
+      ],
+      "caption_sources": [
+        "plum-label",
+        "plum-ingredients",
+        "plum-25-fruits",
+        "plum-uses",
+        "where-to-buy"
+      ],
+      "notes": [
+        "The image says '25 plodova šljive' (25 plums) because that is printed on the jar in the same image; '300 g of plums per 100 g' goes into the caption.",
+        "'Sadrži prirodno prisutne šećere' (contains naturally occurring sugars) is on the product page and goes with the 'bez dodanog šećera' (no added sugar) claim, so the claim is not misleading.",
+        "We do not mention the price, the sale, 'eko' (eco) or diabetics."
+      ]
+    },
+    {
+      "id": "post3",
+      "label": "Post 3",
+      "format": "carousel, 3 slides, 1080x1350, all drawn in code",
+      "goal": "reactions and shares",
+      "window_ui": {
+        "title_bar": "dida_crni_petak.bmp – Paint",
+        "menu": [
+          "Datoteka",
+          "Uređivanje",
+          "Prikaz",
+          "Slika",
+          "Boje",
+          "Pomoć"
+        ],
+        "status_bar": "Za pomoć odaberite Teme pomoći u izborniku Pomoć."
+      },
+      "slides": [
+        {
+          "n": 1,
+          "headline": "Dida ne zna što je AI.",
+          "canvas_details": "crooked black line, yellow sun drawn with the mouse, spray dots, pencil cursor",
+          "alt_text": "Stari Paint prozor sa sivom trakom i paletom boja; na platnu krivo nacrtano sunce i natpis Dida ne zna što je AI.",
+          "sources": []
+        },
+        {
+          "n": 2,
+          "headline": "Dida zna Paint.",
+          "canvas_text": "svaka smokva ručno otvorena i pregledana",
+          "canvas_details": "the real fig jar pasted askew, with a dashed selection box and a white edge from bad cutting",
+          "alt_text": "Paint prozor u kojem je fotografija staklenke džema od smokve nespretno zalijepljena, uz natpis Dida zna Paint.",
+          "sources": [
+            "hand-opened-figs"
+          ]
+        },
+        {
+          "n": 3,
+          "headline": "Dida ne radi popuste na kvalitetu.",
+          "sub": "Ali svrati na didaboza.hr pa vidi što te čeka.",
+          "canvas_details": "the word POPUST (discount) half erased with the eraser; the real logo pasted into the corner",
+          "alt_text": "Paint prozor s napola obrisanom riječi popust, logotipom Dida Boža i porukom da svratiš na didaboza.hr.",
+          "sources": []
+        }
+      ],
+      "caption": "Svi su ovaj Crni petak nacrtali umjetnom inteligencijom. 🤖\n\nDa je Dida radio našu objavu, ne bi otvorio AI. Otvorio bi Paint. On je sve radio rukama, a tako je i danas: svaka smokva se ručno otvara i pregledava.\n\nPopusta na kvalitetu nema. Ali svrati na didaboza.hr pa vidi što te čeka. 🛒\n\nPošalji ovo nekome tko još uvijek crta u Paintu. 🖱️",
+      "hashtags": [
+        "#didaboza",
+        "#crnipetak",
+        "#paint"
+      ],
+      "caption_sources": [
+        "hand-opened-figs",
+        "story-real-person"
+      ],
+      "notes": [
+        "'Dida ne radi popuste na kvalitetu' (Dida doesn't discount quality) is the post's slogan, not a Dida quote, so it is not in quotation marks.",
+        "In the caption Dida is in the conditional ('da je Dida radio…' / 'if Dida had made…'), because he is a real person who has passed away.",
+        "No Windows or Microsoft logo; only the generic Win95 look and the word 'Paint'."
+      ]
+    }
+  ],
+  "revisions": [
+    {
+      "where": "post2",
+      "ai_or_source_suggestion": "web name 'Šljiva bez šećera' (sugar-free plum)",
+      "final": "'bez dodanog šećera' (no added sugar) + 'Sadrži prirodno prisutne šećere.' (contains naturally occurring sugars)",
+      "why": "the label says 'bez dodanog šećera' and the product has 37 g of sugar per 100 g; 'bez šećera' (sugar-free) would be misleading"
+    },
+    {
+      "where": "post1",
+      "ai_or_source_suggestion": "'naš najpoznatiji džem od smokve' (our best-known fig jam)",
+      "final": "'Nagrađivani džem od smokve, naš prvi proizvod.' (award-winning fig jam, our first product)",
+      "why": "'best-known' cannot be verified; 'first product' and the awards can (fig-first-product, fig-awards)"
+    },
+    {
+      "where": "post1, slide 3",
+      "ai_or_source_suggestion": "recipe 'with yogurt and nuts'",
+      "final": "Brie cake (Brie torta)",
+      "why": "yogurt is not mentioned for fig on any page; the Brie cake is an official 3-step recipe"
+    },
+    {
+      "where": "post1, caption",
+      "ai_or_source_suggestion": "'nagrađivan i kod nas i u svijetu' (award-winning at home and abroad)",
+      "final": "'Nagrađivan je u SAD-u i Bruxellesu' (award-winning in the USA and Brussels)",
+      "why": "the awards for the fig jam itself are from the Fancy Food Show (USA) and the Superior Taste Award (Brussels); the Croatian award applies to the whole range"
+    },
+    {
+      "where": "post3, caption",
+      "ai_or_source_suggestion": "'Dida je otvorio Paint.' (Dida opened Paint.)",
+      "final": "'Da je Dida radio našu objavu, ne bi otvorio AI. Otvorio bi Paint.' (If Dida had made our post, he wouldn't have opened AI. He would have opened Paint.)",
+      "why": "Dida is a real person who has passed away; the conditional keeps the joke without inventing his actions"
+    },
+    {
+      "where": "post2, image",
+      "ai_or_source_suggestion": "'300 g šljiva u 100 g pekmeza.' (300 g of plums per 100 g)",
+      "final": "'25 plodova šljive u jednoj tegli.' (25 plums in one jar)",
+      "why": "the same figure is printed on the jar in the image, so the text and product confirm each other; the 300 g goes into the caption"
+    }
+  ],
+  "language_note": "Slide text, captions, hashtags and alt text are in Croatian (they are published); notes and revisions are in English."
+}

@@ -1,0 +1,239 @@
+{
+  "checked_at": "2026-11-28",
+  "brand": "Croxet",
+  "note": "The brand has no website. Sources: the Instagram profile (without logging in), captions from og:description, brief.json (the user's answers) and the product photos in assets/. Quotes stay in the original Croatian, with an English translation.",
+  "facts": [
+    {
+      "id": "ig-bio",
+      "status": "verified",
+      "claim": "Bio: 'baka u dvadesetima' (a granny in her twenties), 'handmade heklane torbice | 100% recycled' (handmade crochet bags), 'narudžbe u inbox | can't promise same bag twice' (orders by inbox), 'Samobor'",
+      "url": "https://www.instagram.com/croxetingprojects/",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-recycled",
+      "status": "verified",
+      "claim": "Crochet bags made from recycled material, each one unique; pronounced 'kro-šet'; a small brand from Samobor",
+      "url": "https://www.instagram.com/croxetingprojects/p/DeuOS7WKfNB/",
+      "use_in": [
+        "post1",
+        "post2"
+      ]
+    },
+    {
+      "id": "ig-sturdy",
+      "status": "verified",
+      "claim": "'Da, čvrste su. Da, drže oblik. I da, napravljene su od recikliranog materijala' (Yes, they're sturdy. Yes, they hold their shape. And yes, they're made from recycled material) – customers at a flea market: 'Ajme kako su čvrste torbice' (wow, how sturdy these bags are)",
+      "url": "https://www.instagram.com/croxetingprojects/p/Df9cjV3qDvS/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "ig-unique",
+      "status": "verified",
+      "claim": "Every bag is one of a kind; 'can't promise same bag twice'",
+      "url": "https://www.instagram.com/croxetingprojects/p/DeuOS7WKfNB/",
+      "use_in": [
+        "post1",
+        "post2"
+      ]
+    },
+    {
+      "id": "ig-character",
+      "status": "verified",
+      "claim": "The brand describes the bags as 'sestre, svaka sa svojim karakterom' (sisters, each with its own character) and asks followers 'Koja je tvoja?' (which one is yours?)",
+      "url": "https://www.instagram.com/croxetingprojects/p/DgDZllXiq7d/",
+      "use_in": [
+        "post2"
+      ]
+    },
+    {
+      "id": "ig-order-dm",
+      "status": "verified",
+      "claim": "The catalogue is in the bio; orders and questions by DM (inbox)",
+      "url": "https://www.instagram.com/croxetingprojects/p/Df7DrQWKaCy/",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-free-shipping",
+      "status": "verified",
+      "claim": "Shipping is free (19 Nov 2026 and 28 Nov 2026)",
+      "url": "https://www.instagram.com/croxetingprojects/reel/DgSRJLroWLr/",
+      "use_in": [
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-keychain-gift",
+      "status": "verified",
+      "claim": "Every bag ordered through Instagram comes with a free keyring (post of 19 Nov 2026)",
+      "url": "https://www.instagram.com/croxetingprojects/p/Df7DrQWKaCy/",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "ig-bf-until-monday",
+      "status": "verified",
+      "claim": "Black Friday reel of 28 Nov 2026: 'Popusti traju do ponedjeljka' (discounts last until Monday)",
+      "url": "https://www.instagram.com/croxetingprojects/reel/DgSRJLroWLr/",
+      "use_in": [
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-no-genai",
+      "status": "verified",
+      "claim": "'Ovaj profil ne podržava generativni AI (osim za prepravke opisa)' (this profile does not support generative AI, except for editing captions); 'svaki šav napravile su moje ruke, a svaku fotku snimile prave osobe' (every stitch was made by my hands, and every photo taken by real people); #madebyhuman",
+      "url": "https://www.instagram.com/croxetingprojects/p/Df9aNezK6mu/",
+      "use_in": [
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-tone",
+      "status": "verified",
+      "claim": "Tone: informal 'ti', self-irony ('baka u dvadesetima' / a granny in her twenties, 'mali tim VELIKIH marketinških stručnjaka' / a small team of BIG marketing experts), Croatian with English slang (POV, edition, bffs), emojis 🧶🤍💌🔗",
+      "url": "https://www.instagram.com/croxetingprojects/p/C_I9J2YKH5r/",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "ig-hashtags",
+      "status": "verified",
+      "claim": "Brand hashtags: #croxet always first; then #handmadeincroatia #heklanetorbice #samobor #crochetbag #madeincroatia",
+      "url": "https://www.instagram.com/croxetingprojects/p/DeuOS7WKfNB/",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "logo",
+      "status": "verified",
+      "claim": "Logo: a circle with the repeated lettering CROXET (coral red #c05e5d), a sage green circle #d4ddb0, a drawing of a girl with a bun and a crochet hook; JPG with a white background",
+      "url": "brief.json",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "brief-products",
+      "status": "verified",
+      "claim": "Photos and descriptions of 9 products from brief.json (e.g. 'torba na rame, prugasta (smeđa, tamnosmeđa, bež), s resama' / a striped shoulder bag in brown, dark brown and beige, with fringes); model names and prices are not known",
+      "url": "brief.json",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "brief-material",
+      "status": "verified",
+      "claim": "Category: handmade crochet bags and clutches made of cotton tape (t-shirt yarn)",
+      "url": "brief.json",
+      "use_in": [
+        "post1"
+      ]
+    },
+    {
+      "id": "brief-offer",
+      "status": "verified",
+      "claim": "Cyber Monday 30 Nov 2026: '50 % popusta na odabrane modele' (50% off selected models), confirmed by the user on 28 Nov 2026; which models are discounted is not known",
+      "url": "brief.json",
+      "use_in": [
+        "post3"
+      ]
+    },
+    {
+      "id": "brief-paint",
+      "status": "verified",
+      "claim": "Post 3 in the Win95 Paint look, without the Windows/Microsoft logo",
+      "url": "brief.json",
+      "use_in": [
+        "post3"
+      ]
+    },
+    {
+      "id": "asset-colors",
+      "status": "verified",
+      "claim": "Colours measured from the photos in assets/: dark brown #2a1f20 (fringed bag), burgundy #5a2835 (burgundy clutch), peach/beige #cdb29a (peach clutch), red #860f22 (bag with chain), olive (bag with flowers)",
+      "url": "assets/",
+      "use_in": [
+        "post1",
+        "post2",
+        "post3"
+      ]
+    },
+    {
+      "id": "audience",
+      "status": "assumption",
+      "claim": "Audience: women 18–40 who love handwork, slow fashion and unique accessories",
+      "url": "brief.json",
+      "use_in": [
+        "post2"
+      ]
+    }
+  ],
+  "do_not_use": [
+    {
+      "claim": "Svaka torbica 15€ (every bag €15)",
+      "reason": "a price from the Black Friday story highlight; a different offer from the user's (50% off selected models), without a date; mixing two offers is confusing",
+      "url": "https://www.instagram.com/croxetingprojects/"
+    },
+    {
+      "claim": "a specific model named as discounted",
+      "reason": "brief.json: which models are discounted is not known",
+      "url": "brief.json"
+    },
+    {
+      "claim": "model names (e.g. 'Snježna', 'Cappuccino') for the bags in assets/",
+      "reason": "those names belong to fluffy bags that are not in assets/; the names of the 9 bags are not known",
+      "url": "https://www.instagram.com/croxetingprojects/p/DgDZllXiq7d/"
+    },
+    {
+      "claim": "'newest model' or 'available' for any bag in assets/",
+      "reason": "IG claims this only for the brown bag from the 26 Nov post, which is not in assets/; availability of one-off pieces changes",
+      "url": "https://www.instagram.com/croxetingprojects/p/DgNh1X5Co01/"
+    },
+    {
+      "claim": "100% recycled / 100% cotton",
+      "reason": "the bio says '100% recycled', the brief says 'cotton tape'; the composition per model is not confirmed; use only 'od recikliranog materijala' (made from recycled material)",
+      "url": "https://www.instagram.com/croxetingprojects/"
+    },
+    {
+      "claim": "eco, sustainable, ecological, waterproof, washable",
+      "reason": "no source",
+      "url": ""
+    },
+    {
+      "claim": "a photo or scene made by AI presented as a real photo",
+      "reason": "the brand says publicly that it does not support generative AI and that all photos were taken by real people",
+      "url": "https://www.instagram.com/croxetingprojects/p/Df9aNezK6mu/"
+    }
+  ],
+  "unavailable": [
+    "Website: does not exist (brief.json → website: null); the crawl scripts and extract_style.py do not apply",
+    "Instagram without logging in: the 12 newest/pinned posts are visible; like and comment counts are visible only in og:description, the comments themselves are not",
+    "The content of the story highlights and the carousel slides after the first were not reviewed without logging in",
+    "The Google Sites catalogue from the bio was not opened: the brief says the brand has no website; it might contain model names and prices",
+    "Fonts on the post images: unknown (only the style was recognised: a thin serif font, white text over the photo)",
+    "Cookies: Instagram without logging in showed no cookie banner, only a login window (closed)"
+  ]
+}

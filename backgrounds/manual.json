@@ -1,0 +1,30 @@
+{
+  "provider": "manual",
+  "tool": "ChatGPT",
+  "model": "not shown in the interface",
+  "date": "2026-11-28",
+  "prompts": "backgrounds/PROMPTS.md (each image in a new chat)",
+  "notes": "The images were saved manually under the names from PROMPTS.md. They were reviewed before rendering: no text, jars, bottles, packaging or people.",
+  "images": {
+    "post1_slide2": {
+      "file": "post1_slide2.png",
+      "size": "1536x1024"
+    },
+    "post1_slide3": {
+      "file": "post1_slide3.png",
+      "size": "1536x1024"
+    },
+    "post1_slide4": {
+      "file": "post1_slide4.png",
+      "size": "1536x1024"
+    },
+    "post1_slide5": {
+      "file": "post1_slide5.png",
+      "size": "1536x1024"
+    },
+    "post2_image": {
+      "file": "post2_image.png",
+      "size": "1024x1536"
+    }
+  }
+}

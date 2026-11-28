@@ -1,0 +1,77 @@
+{
+  "results": [
+    {
+      "check": "All images exist and are 1080x1350",
+      "ok": true,
+      "detail": "10 images"
+    },
+    {
+      "check": "Captions: exist, match copy.json, ≤2200 characters, ≤30 hashtags",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Claims: each has a source, no forbidden wording",
+      "ok": true,
+      "detail": "no problems"
+    },
+    {
+      "check": "Logo and jars come only from assets/ (downloaded from didaboza.hr)",
+      "ok": true,
+      "detail": "jar_fig_240.png, jar_plum_240.png, logo.png"
+    },
+    {
+      "check": "AI backgrounds are used only as backgrounds (backgrounds/), not from the test folder",
+      "ok": true,
+      "detail": "post1_slide2.png, post1_slide3.png, post1_slide4.png, post1_slide5.png, post2_image.png"
+    },
+    {
+      "check": "Origin of the AI backgrounds recorded",
+      "ok": true,
+      "detail": "manual: ChatGPT 2026-11-28"
+    },
+    {
+      "check": "Palette in code (common.js) is recorded in the plan (plan.json → palette)",
+      "ok": true,
+      "detail": "9 colours"
+    },
+    {
+      "check": "Colours in posts 1 and 2 come from the brand palette",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Fonts come from the analysis (Lora, Open Sans, Patrick Hand) + pixel fonts for Paint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Text contrast ≥ WCAG AA",
+      "ok": true,
+      "detail": "headlines and steps 11.2, labels and tip 5.8, CTA 5.8, plum 15.1, plum 10.1, Paint 21.0, Paint 8.6"
+    },
+    {
+      "check": "Smallest visible text ≥ 24 px (≈ 8.6 pt on a phone)",
+      "ok": true,
+      "detail": "smallest 24 px ≈ 8.6 pt on a 390 px screen (post1_slide1.html: \"1/6\")"
+    }
+  ],
+  "assets": {
+    "logo.png": {
+      "url": "https://www.didaboza.hr/site/assets/files/2152/dida-boza---logo---color-s-dalmatia-ispod.png",
+      "sha256": "c732fd455bfd0ac6"
+    },
+    "jar_fig_240.png": {
+      "url": "https://www.didaboza.hr/site/assets/files/1053/ekoloski_dzem_smokva_240g__3.png",
+      "sha256": "f2c23392f286deff"
+    },
+    "jar_plum_240.png": {
+      "url": "https://www.didaboza.hr/site/assets/files/1838/wsljiva-db-240g-packshot.png",
+      "sha256": "edcfccadfbfa6aca"
+    },
+    "jar_fig_240_alt.png": {
+      "url": "https://www.didaboza.hr/site/assets/files/1144/ekoloski_dzem_dida_boza_smokva_240.png",
+      "sha256": "6b68c128842b3dd5"
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "status": "approved 2026-11-28 (approval simulated for the recipe test; the user did not see the plan)",
+  "language_note": "Fields that appear on the images (headline, label) are in Croatian; everything else is in English.",
+  "approval": {
+    "date": "2026-11-28",
+    "by": "simulated (test agent, without the user)",
+    "simulated": true,
+    "decisions": [
+      "Order as in brief.json: post1 = hero (single image), post2 = carousel, post3 = Cyber Monday Paint; the templates post1.js and post2.js are swapped (a separate task in phase 5).",
+      "Carousel: 'Svaka ima karakter. Koja si ti?' (Each one has character. Which one are you?) – 4 bags, 4 personality types, a call to tag a friend.",
+      "AI backgrounds stay in manual mode (the user generates them). Originally with an open question about the brand's stance on generative AI and an AI note in the captions of posts 1 and 2; on 2026-11-28 the user decided to use the Gemini backgrounds without that note (see brief.json → decisions).",
+      "Offer: only '50 % popusta na odabrane modele' (50% off selected models), 30 Nov 2026; the 'Svaka torbica 15€' (every bag €15) offer from a story highlight is not mentioned.",
+      "Open questions for the user: which models are discounted; whether the free keyring still applies; whether the Google Sites catalogue may be opened."
+    ]
+  },
+  "global_rules": {
+    "palette": {
+      "cream": "#f7f1e6",
+      "espresso": "#2a1f20",
+      "coral": "#c05e5d",
+      "coralDeep": "#a3423f",
+      "sage": "#d4ddb0",
+      "blush": "#f8acb5",
+      "burgundy": "#5a2835",
+      "white": "#ffffff",
+      "sources": {
+        "cream": "derived (light background, close to the cream/beige bags)",
+        "espresso": "assets/bag_fringe_brown_stripes.webp (measured)",
+        "coral": "logo: the CROXET lettering (measured)",
+        "coralDeep": "derived: a darker coral for small text (contrast 5.5 on cream)",
+        "sage": "logo: the circle (measured)",
+        "blush": "logo: the cheeks (measured)",
+        "burgundy": "assets/clutch_burgundy.webp (measured)",
+        "white": "logo: the JPG background"
+      }
+    },
+    "type": {
+      "headline": "EB Garamond SemiBold (replaced Cormorant Garamond on 2026-11-28: Cormorant draws the caron on š, č, ž detached and shifted, so Croatian text looks wrong)",
+      "body": "Open Sans",
+      "accent": "Patrick Hand",
+      "paint": "Pixelify Sans, VT323"
+    },
+    "brand_hashtag": "#croxet",
+    "allowed_offer": {
+      "text": "50 % popusta na odabrane modele",
+      "percent": "50 %",
+      "posts": [
+        "post3"
+      ],
+      "source": "brief-offer"
+    },
+    "claims_forbidden": [
+      "model names and prices (unknown)",
+      "any specific bag shown as discounted",
+      "Svaka torbica 15€ (every bag €15)",
+      "100% / eco / sustainable / waterproof",
+      "'newest model' or 'available' for the bags in assets/",
+      "a claim that the post was made without AI",
+      "an AI scene presented as a real photo"
+    ],
+    "image_model_rule": "The image model only draws empty scenes: no bags, no text, no logo, no people or hands. The bags (cut-outs from assets/), the logo and all text are added by code.",
+    "contrast_pairs": [
+      [
+        "headlines and lines: espresso on cream",
+        "#2a1f20",
+        "#f7f1e6",
+        4.5
+      ],
+      [
+        "labels and bag description: dark coral on cream",
+        "#a3423f",
+        "#f7f1e6",
+        4.5
+      ],
+      [
+        "badge number: white on coral (34 px bold, large text)",
+        "#ffffff",
+        "#c05e5d",
+        3
+      ],
+      [
+        "call to action: cream on burgundy",
+        "#f7f1e6",
+        "#5a2835",
+        4.5
+      ],
+      [
+        "call to action: pink on burgundy",
+        "#f8acb5",
+        "#5a2835",
+        4.5
+      ],
+      [
+        "signature: cream on espresso",
+        "#f7f1e6",
+        "#2a1f20",
+        4.5
+      ],
+      [
+        "Paint: black on white",
+        "#000000",
+        "#ffffff",
+        4.5
+      ],
+      [
+        "Paint: blue on white",
+        "#0000ff",
+        "#ffffff",
+        4.5
+      ],
+      [
+        "Paint: red POPUST on white (large text)",
+        "#ff0000",
+        "#ffffff",
+        3
+      ]
+    ]
+  },
+  "assets_required": [
+    {
+      "id": "logo",
+      "url": "user (brief.json → assets.sources, 2026-11-28)",
+      "save_as": "assets/logo.jpg"
+    },
+    {
+      "id": "bag_fringe_brown_stripes",
+      "url": "user (brief.json)",
+      "save_as": "assets/bag_fringe_brown_stripes.webp"
+    },
+    {
+      "id": "bag_fringe_darkgreen_stripes",
+      "url": "user (brief.json)",
+      "save_as": "assets/bag_fringe_darkgreen_stripes.webp"
+    },
+    {
+      "id": "bag_red_chain",
+      "url": "user (brief.json)",
+      "save_as": "assets/bag_red_chain.webp"
+    },
+    {
+      "id": "bag_olive_flowers",
+      "url": "user (brief.json)",
+      "save_as": "assets/bag_olive_flowers.webp"
+    },
+    {
+      "id": "clutch_peach",
+      "url": "user (brief.json)",
+      "save_as": "assets/clutch_peach.webp"
+    },
+    {
+      "id": "clutch_burgundy",
+      "url": "user (brief.json)",
+      "save_as": "assets/clutch_burgundy.webp"
+    },
+    {
+      "id": "bag_cream_handle",
+      "url": "user (brief.json)",
+      "save_as": "assets/bag_cream_handle.webp"
+    },
+    {
+      "id": "bag_burgundy_grey_cream",
+      "url": "user (brief.json)",
+      "save_as": "assets/bag_burgundy_grey_cream.webp"
+    },
+    {
+      "id": "bag_taupe_sticker",
+      "url": "user (brief.json)",
+      "save_as": "assets/bag_taupe_sticker.webp"
+    }
+  ],
+  "template_tasks": [
+    "src/templates/post1.js: single image (hero) with the AI background post1_image, the fringed bag, the logo as a round sticker.",
+    "src/templates/post2.js: 6-slide carousel (cover, 4 types with the AI backgrounds post2_slide2–post2_slide5, a call to tag).",
+    "src/templates/post3.js: a Paint drawing of a ball of yarn and a bag instead of the sun and fig; the bag with flowers pasted in instead of the jar.",
+    "src/lib/common.js: Croxet palette, EB Garamond font, placeholder background from the palette, round logo.",
+    "src/prompts/backgrounds.js: scenes without the product, new ids.",
+    "scripts/check_copy.py and scripts/qa.py: brand hashtag, allowed offer, bags instead of jars, contrast pairs, fonts."
+  ],
+  "posts": [
+    {
+      "id": "post1",
+      "title": "Prugasta. S resama. Jedina takva.",
+      "title_en": "Striped. With fringes. One of a kind.",
+      "goal": "Product feature, purchase interest (DM)",
+      "format": "single image 1080×1350 (AI background post1_image + bag cut-out + logo + text)",
+      "concept": "A hero shot of the striped fringed bag in front of a warm wall scene with leaf shadows. The emphasis is on it being one of a kind ('can't promise same bag twice') and sturdy; call to action to DM.",
+      "product": "assets/bag_fringe_brown_stripes.webp",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "Prugasta. S resama. Jedina takva.",
+          "label": "Ručno heklano · Samobor",
+          "background": {
+            "id": "post1_image",
+            "size": "1024x1536",
+            "scene": "a warm cream plaster wall with soft autumn leaf shadows, a little dark wooden floor at the bottom; the top third calm"
+          },
+          "product_space": "right half, the bag from y≈360 to below the bottom edge (cut-off fringes hidden)",
+          "text_space": "left column at the top (headline, fact line), small text at the bottom"
+        }
+      ],
+      "rationale": [
+        "The fringed bag is first in brief.json → products_to_promote and visually the most recognisable.",
+        "'Every one is unique' and 'can't promise same bag twice' are verified claims (ig-unique, ig-bio) and give a reason to send a DM quickly.",
+        "'Čvrste su, drže oblik' (they are sturdy and hold their shape) is a sentence the brand itself highlights (ig-sturdy).",
+        "The warm, natural scene matches the real autumn photos on the profile; text on the left as in the brand's IG images."
+      ],
+      "risks": [
+        "AI background vs. the brand's stance (ig-no-genai): originally a note in the caption or replacing it with an own photo; the user chose the Gemini background without a note",
+        "do not claim the bag is available or the newest"
+      ]
+    },
+    {
+      "id": "post2",
+      "title": "Svaka ima karakter. Koja si ti?",
+      "title_en": "Each one has character. Which one are you?",
+      "goal": "Shares and tagging (tag a friend), secondarily saves",
+      "format": "carousel, 6 slides, 1080×1350",
+      "concept": "A small personality test: four bags, four types of girl. Each slide: a scene that fits the type, the bag, a playful headline and three 'you know you're her if' lines, with a factual bag description from the brief at the bottom. Last slide: 'Tagaj frendicu koja je ova' (tag the friend who is this one) and 'nijedna nije ista dvaput' (no two are the same).",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "headline": "Svaka ima karakter. Koja si ti?",
+          "visual": "cream background, a sage circle as in the logo, four bag cut-outs numbered 1–4",
+          "background": null
+        },
+        {
+          "n": 2,
+          "type": "type",
+          "headline": "Ulaziš. Svi se okrenu.",
+          "product": "assets/bag_red_chain.webp",
+          "background": {
+            "id": "post2_slide2",
+            "size": "1536x1024",
+            "scene": "a small round marble cafe table on cobblestones at dusk, blurred warm lights, an espresso cup"
+          },
+          "product_space": "lower right, across the border between photo and panel"
+        },
+        {
+          "n": 3,
+          "type": "type",
+          "headline": "Cvijeće i kad je studeni.",
+          "product": "assets/bag_olive_flowers.webp",
+          "background": {
+            "id": "post2_slide3",
+            "size": "1536x1024",
+            "scene": "a weathered wooden garden table, terracotta pots with herbs, soft morning light"
+          },
+          "product_space": "lower right"
+        },
+        {
+          "n": 4,
+          "type": "type",
+          "headline": "Rese lete. Ti ne staješ.",
+          "product": "assets/bag_fringe_darkgreen_stripes.webp",
+          "background": {
+            "id": "post2_slide4",
+            "size": "1536x1024",
+            "scene": "an old wooden fence at the edge of a meadow with dry grass at golden hour"
+          },
+          "product_space": "lower right"
+        },
+        {
+          "n": 5,
+          "type": "type",
+          "headline": "Kava s curama? Već si tamo.",
+          "product": "assets/clutch_peach.webp",
+          "background": {
+            "id": "post2_slide5",
+            "size": "1536x1024",
+            "scene": "a cafe table by the window, a cappuccino with latte art, a croissant on a small plate, soft daylight"
+          },
+          "product_space": "lower right"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "headline": "Tagaj frendicu koja je ova.",
+          "visual": "burgundy background, the other four bags in a row (clutch_burgundy, bag_cream_handle, bag_burgundy_grey_cream, bag_taupe_sticker), logo",
+          "background": null
+        }
+      ],
+      "rationale": [
+        "The brand already writes 'svaka sa svojim karakterom' (each with its own character) and asks 'Koja je tvoja?' (which one is yours?) (ig-character): the carousel develops the brand's own format rather than importing someone else's.",
+        "The goal in the brief is saves or shares; a personality test with a 'tag a friend' call is the strongest sharing mechanism and invites comments with the numbers 1–4.",
+        "The self-ironic tone ('baka u dvadesetima' / a granny in her twenties, 'POV', 'edition') fits the playful descriptions of the types (ig-tone).",
+        "It does not repeat the pinned carousel 'Kako do torbice' (how to get a bag) and shows 8 of the 9 bags from assets/ without a single invented name or price."
+      ],
+      "risks": [
+        "the types are a joke, not product claims; facts only in the line with the description from the brief",
+        "AI backgrounds (4) vs. the brand's stance (the user chose to use them)",
+        "do not claim availability"
+      ]
+    },
+    {
+      "id": "post3",
+      "title": "Heklica ne zna što je AI. (Cyber Monday)",
+      "title_en": "The crochet hook doesn't know what AI is. (Cyber Monday)",
+      "goal": "Reactions and shares; announcing the offer on 30 Nov 2026",
+      "format": "Paint carousel, 3 slides, all drawn in code (no AI images)",
+      "concept": "The Win95 Paint look as a joke on the brand's stance on generative AI: the bags are made by hands and a crochet hook. Slide 1: a clumsy Paint drawing of a ball of yarn, a crochet hook and a bag. Slide 2: the real photo of the bag with flowers pasted in. Slide 3: the word POPUST (discount) being erased, 'cyber monday. samo 30. 11.' (only 30 Nov) and the exact offer from the brief, logo.",
+      "slides": [
+        {
+          "n": 1,
+          "headline": "Heklica ne zna što je AI.",
+          "visual": "Paint: ball of yarn, crochet hook, bag, spray"
+        },
+        {
+          "n": 2,
+          "headline": "Ovo je prava fotka. Kunem se.",
+          "visual": "the bag_olive_flowers cut-out pasted with marching-ants selection (no mention of the discount on this slide)"
+        },
+        {
+          "n": 3,
+          "headline": "cyber monday. samo 30. 11.",
+          "visual": "POPUST being erased, the offer, logo"
+        }
+      ],
+      "rationale": [
+        "The brief asks for the Paint motif (brief-paint); everything is drawn in code, so there are no AI images, in line with the brand's stance (ig-no-genai).",
+        "The joke is about the bags (handwork) and does not claim the post was made without AI.",
+        "The offer is taken verbatim from the brief (brief-offer); the BF reel says the discounts last until Monday (ig-bf-until-monday), which matches 30 Nov.",
+        "Lower case in 'cyber monday' because in Pixelify Sans a capital C reads like O."
+      ],
+      "risks": [
+        "the bag on slide 2 must not look discounted: the discount appears only on slide 3, and the caption says the list of models is available by DM",
+        "do not mention €15",
+        "date: 30 Nov 2026 is still ahead (today is 28 Nov)"
+      ]
+    }
+  ]
+}

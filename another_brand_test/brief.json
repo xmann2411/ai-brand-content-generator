@@ -1,0 +1,95 @@
+{
+  "phase": 1,
+  "created": "2026-11-28",
+  "note": "The user's answers to the brief for testing the recipe on a second brand. The brand has only Instagram, no website or web shop.",
+  "brand": "Croxet",
+  "instagram": "https://www.instagram.com/croxetingprojects/",
+  "website": null,
+  "shop": "no web shop; purchases through Instagram (DM) – check on the profile",
+  "category": "handmade crochet bags and clutches made of cotton tape (t-shirt yarn)",
+  "products_to_promote": [
+    {
+      "file": "assets/bag_fringe_brown_stripes.webp",
+      "description": "torba na rame, prugasta (smeđa, tamnosmeđa, bež), s resama",
+      "description_en": "shoulder bag, striped (brown, dark brown, beige), with fringes"
+    },
+    {
+      "file": "assets/bag_fringe_darkgreen_stripes.webp",
+      "description": "torba na rame, prugasta (smeđa, tamnozelena, bež), s resama",
+      "description_en": "shoulder bag, striped (brown, dark green, beige), with fringes"
+    },
+    {
+      "file": "assets/bag_burgundy_grey_cream.webp",
+      "description": "torbica s ručkom, prugasta (bordo, siva, krem)",
+      "description_en": "handbag with a handle, striped (burgundy, grey, cream)"
+    },
+    {
+      "file": "assets/clutch_peach.webp",
+      "description": "clutch, breskva/bež",
+      "description_en": "clutch, peach/beige"
+    },
+    {
+      "file": "assets/clutch_burgundy.webp",
+      "description": "clutch, bordo u dvije nijanse",
+      "description_en": "clutch, burgundy in two shades"
+    },
+    {
+      "file": "assets/bag_cream_handle.webp",
+      "description": "torbica s okruglom ručkom, krem",
+      "description_en": "handbag with a round handle, cream"
+    },
+    {
+      "file": "assets/bag_red_chain.webp",
+      "description": "torba na rame, crvena, s metalnim lancem",
+      "description_en": "shoulder bag, red, with a metal chain"
+    },
+    {
+      "file": "assets/bag_olive_flowers.webp",
+      "description": "torba na rame, maslinasta, s heklanim cvjetićima",
+      "description_en": "shoulder bag, olive, with crochet flowers"
+    },
+    {
+      "file": "assets/bag_taupe_sticker.webp",
+      "description": "mala torbica, siva-smeđa, izrezana kao naljepnica (bijeli rub)",
+      "description_en": "small bag, grey-brown, cut out like a sticker (white edge)"
+    }
+  ],
+  "product_names_and_prices": "unknown; do not invent model names or prices (check on Instagram, otherwise leave them out)",
+  "audience": "assumption: women 18–40 who love handwork, slow fashion and unique accessories",
+  "goals": [
+    "Post 1 (hero): product feature, goal purchase interest",
+    "Post 2 (carousel): the idea is free; goal saves or shares",
+    "Post 3: Cyber Monday 30 Nov 2026, Paint motif (as in the recipe), goal reactions and shares"
+  ],
+  "offer": {
+    "text": "50 % popusta na odabrane modele",
+    "date": "Cyber Monday, 30 Nov 2026",
+    "source": "the user, in the brief on 28 Nov 2026",
+    "unknown": "exactly which models are discounted; do not name specific models as discounted"
+  },
+  "inspiration": [
+    "the brand's own Instagram",
+    "Win95 Paint look for post 3 (without the Windows/Microsoft logo); the user rejected a direct GTA 6 theme because of the trademark"
+  ],
+  "constraints": [
+    "the logo and bags must be original photos: never through the image generator",
+    "no invented model names, prices, materials or statements",
+    "the only discount that may be mentioned is the one in 'offer'",
+    "do not download images from Instagram without permission; use only assets/"
+  ],
+  "assets": {
+    "logo": "assets/logo.jpg (JPG with a white background)",
+    "products": "assets/*.webp (already cut out, transparent background)",
+    "sources": {
+      "assets/": "provided by the user on 28 Nov 2026"
+    }
+  },
+  "backgrounds": "the user generates them herself (manual mode) from backgrounds/PROMPTS.md",
+  "date_check": "Black Friday 2026 was on 27 Nov; the user chose Cyber Monday, 30 Nov 2026.",
+  "deadline": "2026-11-29",
+  "decisions": [
+    "2026-11-28: the user decided to use the AI backgrounds from Gemini without an AI note in the captions; the profile's stance on generative AI does not affect these posts",
+    "2026-11-28: for Cyber Monday only '50 % popusta na odabrane modele' (50% off selected models) applies; the 'Svaka torbica 15€' (every bag €15) offer is not mentioned"
+  ],
+  "language_note": "Product descriptions and the offer text are quoted in Croatian, as they appear in the posts."
+}
