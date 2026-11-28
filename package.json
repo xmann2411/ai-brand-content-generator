@@ -10,7 +10,9 @@
     "render": "node src/render.js",
     "check": "python scripts/check_copy.py",
     "qa": "python scripts/qa.py",
-    "pdf": "node scripts/build_pdf.mjs"
+    "pdf": "node scripts/build_pdf.mjs",
+    "test": "python -m pytest -q",
+    "verify": "python scripts/verify_sources.py"
   },
   "engines": {
     "node": ">=22"

@@ -11,20 +11,24 @@ Field values that end up on the images or in captions are Croatian; all other va
   "checked_at": "2026-11-26",
   "facts": [
     { "id": "plum-label", "status": "verified", "claim": "Label: PEKMEZ Šljiva, BEZ DODANOG ŠEĆERA …",
-      "url": "https://…/packshot.png", "use_in": ["post2"] }
+      "url": "https://…/packshot.png", "use_in": ["post2"] },
+    { "id": "plum-ingredients", "status": "verified", "claim": "Ingredients: plum …", "url": "https://…/pekmez-sljiva-240/",
+      "excerpts": ["Sastojci: šljiva. Sadrži prirodno prisutne šećere"], "use_in": ["post2"] }
   ],
   "do_not_use": [ { "claim": "pogodna za dijabetičare (suitable for diabetics)", "reason": "health claim", "url": "https://…" } ],
   "unavailable": [ "Instagram: only 12 posts visible without logging in" ]
 }
 ```
 `status`: `verified` or `assumption`. For a claim from a label, `url` is the product photo or the product page.
+`excerpts` (website facts only) are verbatim phrases from the page; `scripts/verify_sources.py` adds `verification`.
+In `plan.json`, `approval` (with `plan_sha256`) is written by `scripts/approve_plan.py`, never by hand.
 
 ## plan.json (phase 3)
 
 ```json
 {
   "status": "approved 2026-11-28 (name)",
-  "approval": { "date": "2026-11-28", "by": "name", "decisions": ["…"] },
+  "approval": { "date": "2026-11-28", "by": "name", "plan_sha256": "…", "decisions": ["…"] },
   "global_rules": {
     "palette": { "cream_bg": "#fbf4e4", "olive": "#56652c", "…": "every colour from src/lib/common.js must be here" },
     "type": { "headline": "Lora Bold", "…": "…" },

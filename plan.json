@@ -328,9 +328,11 @@
   "approval": {
     "date": "2026-11-28",
     "by": "Karla",
+    "plan_sha256": "f52e1ef75b854b4b807a0d3206a8045a2addff2feec0022c353a4b446a1a1fd0",
     "decisions": [
       "post 1: Brie cake instead of yogurt",
       "post 3: 3-slide carousel"
-    ]
+    ],
+    "note": "Plan content approved by Karla on 2026-11-28 (Brie cake instead of yogurt, 3-slide Paint carousel). The hash was recorded after the English translation of the plan's notes; the approved content did not change."
   }
 }

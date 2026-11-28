@@ -20,7 +20,9 @@
 - ✅ The origin of the AI backgrounds is recorded in `backgrounds/manual.json` (ChatGPT, 2026-11-28, prompts from `backgrounds/PROMPTS.md`).
 - ✅ The Pollinations test image is not used in the posts; it is only in `backgrounds/_test_pollinations/`.
 - ✅ Every colour from `src/lib/common.js` is recorded in `plan.json → palette`. The three derived colours (`#1d1f3a`, `#efe3a4`, `#e6c77a`) have their origin recorded in the plan.
-- Total: `npm run qa` → **11/11**.
+- ✅ All 20 website facts are verified against the stored page text by `scripts/verify_sources.py` (excerpt found, SHA-256 of the source recorded); 10 facts from label photos and Instagram are marked for manual checking.
+- ✅ The plan approval is bound to the plan's SHA-256 (`scripts/approve_plan.py`); the hash was recorded after the English translation of the plan's notes.
+- Total: `npm run qa` → **13/13**.
 
 ## 2a. Reproducibility test run (2026-11-28)
 

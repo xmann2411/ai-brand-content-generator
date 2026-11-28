@@ -18,3 +18,4 @@ assets/*.png
 another_brand_test/node_modules/
 another_brand_test/build/
 another_brand_test/.env
+.pytest_cache/

@@ -22,7 +22,7 @@ must have a source in sources.json.
 |---|---|
 | 1 | `brief.json` (if files from `brief.json → assets` are missing, e.g. in a fresh clone, run `npm run assets` instead of redoing the brief) |
 | 2 | `analysis.md` and `sources.json` (`crawl/main/` is only needed to redo the analysis) |
-| 3 | `plan.json` with a `status` that starts with "approved" |
+| 3 | `plan.json` approved, and `python scripts/approve_plan.py --check` passes (the approval matches the plan's SHA-256) |
 | 4 | `copy.json`, and `npm run check` passes |
 | 5 | all backgrounds from `backgrounds/PROMPTS.md` **and** all PNGs in `output/post1–3/` |
 | 6 | never skipped (takes ~10 s) |

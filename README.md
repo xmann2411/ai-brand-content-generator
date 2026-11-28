@@ -58,6 +58,21 @@ Full QA check (result in `output/qa_report.json`):
 npm run qa
 ```
 
+Unit tests (`pip install pytest`; they also run on every push in GitHub Actions):
+```bash
+npm test
+```
+
+Re-check the website facts against the crawled pages (needs the crawl data locally):
+```bash
+npm run verify
+```
+
+Record a plan approval bound to the plan's SHA-256 (any later change makes it stale):
+```bash
+python scripts/approve_plan.py --by "Name"
+```
+
 The PDF guide and review is rebuilt from `docs/overview.html` with `npm run pdf`.
 
 Phases 1–4 are run in Claude Code with the start command from [`prompts/00_start.md`](prompts/00_start.md).
@@ -73,9 +88,28 @@ Each phase saves a file. If all output files of a phase exist, the phase is skip
 | 3. Plan | analysis, brief | goal, format, concept and reasoning for 3 posts; human approval | `plan.json`, `plan.md` | Claude Code + human |
 | 4. Copy | plan, sources | headlines, recipes, captions, hashtags, alt text, list of revisions | `copy.json`, `copy.md` | Claude Code + `check_copy.py` |
 | 5. Visuals | copy, plan, assets | AI backgrounds, then HTML templates → PNG | `backgrounds/`, `output/` | `npm run backgrounds`, `npm run render` |
-| 6. Check | finished posts | automatic (11) and manual checks | `qa.md`, `output/qa_report.json` | `npm run qa` + human |
+| 6. Check | finished posts | automatic (13) and manual checks | `qa.md`, `output/qa_report.json` | `npm run qa` + human |
 
 **Test run (2026-11-28):** a new agent with no context got a clean copy of the project (only the brief, logo, jars, prompts, code and the ChatGPT backgrounds) and the start command. It went through all phases in about 13 minutes. It produced its own analysis, plan and copy, all 10 images and a passing QA. It found 17 unclear points in the prompts: the shape of the JSON files was missing, the `crawl/main/` folder was named wrongly, it was not clear that the templates fix the formats, `manual.json` was missing and there was no date check. All were fixed in the prompts and code.
+
+## What is automated and what is not
+
+| Step | How it runs | Automated? | Where |
+|---|---|---|---|
+| Brief | answers written into `brief.json` | no, a human answers; the agent asks the questions | `prompts/01_brief.md` |
+| Crawling the website | Python scripts | yes | `crawl/scripts/` |
+| Brand colours and fonts from the CSS | Python script | yes | `scripts/extract_style.py` |
+| Instagram review | the agent in a browser, without logging in | partly: the agent does it, nothing is scripted | `prompts/02_analysis.md` |
+| Analysis, plan, copy | the agent in Claude Code following the prompts | partly: the agent writes them; **no code calls the Claude API** | `prompts/02–04` |
+| Checking quoted facts against the stored website text | Python script, writes the result and source SHA-256 into `sources.json` | yes, for website facts; label photos and Instagram are checked by hand | `scripts/verify_sources.py` |
+| Plan approval | a human approves; the script records the plan's SHA-256 | the approval is human, the hash check is automatic | `scripts/approve_plan.py` |
+| Copy rules (sources, forbidden claims, headline length, hashtags) | Python script | yes | `scripts/check_copy.py` |
+| AI backgrounds | OpenAI API, or manually in ChatGPT/Gemini | yes with a key; **in this demo manual (ChatGPT)** | `src/backgrounds.js` |
+| Reviewing the backgrounds | a human (or the agent) looks at them | no | `prompts/05_visuals.md` |
+| Rendering the posts | HTML templates → PNG | yes, deterministic | `src/render.js` |
+| QA (13 checks) | Python + browser | yes | `scripts/qa.py` |
+| Final visual review and approval | a human | no | `qa.md` |
+| Unit tests | pytest, also on every push in GitHub Actions | yes | `tests/`, `.github/workflows/tests.yml` |
 
 ## Tools and models in this demo
 
@@ -138,7 +172,8 @@ src/backgrounds.js      AI backgrounds (openai | pollinations | manual)
 src/prompts/            prompts for the backgrounds
 src/templates/          templates for posts 1–3
 src/lib/common.js       colours, fonts, helpers
-scripts/                extract_style.py, check_copy.py, qa.py, text_sizes.mjs, contact_sheet.py, build_pdf.mjs
+scripts/                download_assets.py, extract_style.py, verify_sources.py, approve_plan.py, check_copy.py, qa.py, text_sizes.mjs, contact_sheet.py, build_pdf.mjs
+tests/                  pytest unit tests (run on every push by .github/workflows/tests.yml)
 crawl/                  crawl scripts, crawl/pages.json (URL list) and crawl/style.json; the copied page text is not included
 assets/                 logo and jar photos (not included; downloaded with `npm run assets`)
 backgrounds/            AI backgrounds, PROMPTS.md, manual.json

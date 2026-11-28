@@ -9,12 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-sys.stdout.reconfigure(encoding="utf-8")
-
 ROOT = Path(__file__).resolve().parent.parent
-sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
-copy = json.loads((ROOT / "copy.json").read_text(encoding="utf-8"))
-ids = {f["id"] for f in sources["facts"]}
 
 FORBIDDEN = [
     (r"bez\s+šećera", "'bez šećera' / 'sugar-free' (only 'bez dodanog šećera' / 'no added sugar' is allowed)"),
@@ -29,6 +24,7 @@ FORBIDDEN = [
 ]
 SKIP_KEYS = {"alt_text", "sources", "canvas_details", "n", "type"}
 MAX_HEADLINE = 36
+BRAND_TAG = "#didaboza"
 
 
 def units(post):
@@ -49,35 +45,48 @@ def texts(post):
     return out
 
 
-problems = []
-for post in copy["posts"]:
-    pid = post["id"]
-    used = set(post.get("caption_sources", []))
-    for sl in units(post):
-        used |= set(sl.get("sources", []))
-    problems += [f"{pid}: source not found in sources.json: {m}" for m in sorted(used - ids)]
+def find_problems(copy: dict, sources: dict) -> list[str]:
+    ids = {f["id"] for f in sources["facts"]}
+    problems = []
+    for post in copy["posts"]:
+        pid = post["id"]
+        used = set(post.get("caption_sources", []))
+        for sl in units(post):
+            used |= set(sl.get("sources", []))
+        problems += [f"{pid}: source not found in sources.json: {m}" for m in sorted(used - ids)]
 
-    for where, t in texts(post):
-        low = t.lower()
-        for rx, name in FORBIDDEN:
-            for m in re.finditer(rx, low):
-                ctx = low[max(0, m.start() - 12): m.end()]
-                if rx.startswith(r"bez\s+") and "dodan" in ctx:
-                    continue
-                problems.append(f"{pid} {where}: {name} -> {t[:70]}")
-        if pid == "post2" and "ekološ" in low:
-            problems.append(f"{pid} {where}: 'ekološki' (eco) for the plum spread -> {t[:70]}")
+        for where, t in texts(post):
+            low = t.lower()
+            for rx, name in FORBIDDEN:
+                for m in re.finditer(rx, low):
+                    ctx = low[max(0, m.start() - 12): m.end()]
+                    if rx.startswith(r"bez\s+") and "dodan" in ctx:
+                        continue
+                    problems.append(f"{pid} {where}: {name} -> {t[:70]}")
+            if pid == "post2" and "ekološ" in low:
+                problems.append(f"{pid} {where}: 'ekološki' (eco) for the plum spread -> {t[:70]}")
 
-    for sl in units(post):
-        h = sl.get("headline", "")
-        if len(h) > MAX_HEADLINE:
-            problems.append(f"{pid} slide {sl.get('n', 'image')}: headline longer than {MAX_HEADLINE} characters ({len(h)})")
+        for sl in units(post):
+            h = sl.get("headline", "")
+            if len(h) > MAX_HEADLINE:
+                problems.append(f"{pid} slide {sl.get('n', 'image')}: headline longer than {MAX_HEADLINE} characters ({len(h)})")
 
-    tags = post["hashtags"]
-    if not tags or tags[0] != "#didaboza" or not 3 <= len(tags) <= 5:
-        problems.append(f"{pid}: hashtags must start with #didaboza and be 3–5")
+        tags = post["hashtags"]
+        if not tags or tags[0] != BRAND_TAG or not 3 <= len(tags) <= 5:
+            problems.append(f"{pid}: hashtags must start with {BRAND_TAG} and be 3–5")
+    return problems
 
-for line in problems:
-    print(line)
-print("no problems" if not problems else f"{len(problems)} problems")
-sys.exit(1 if problems else 0)
+
+def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    copy = json.loads((ROOT / "copy.json").read_text(encoding="utf-8"))
+    problems = find_problems(copy, sources)
+    for line in problems:
+        print(line)
+    print("no problems" if not problems else f"{len(problems)} problems")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

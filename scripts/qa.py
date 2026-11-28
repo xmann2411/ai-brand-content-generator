@@ -5,6 +5,7 @@ Result: printed in the terminal and saved to output/qa_report.json. Exit code 1 
 Manual checks (looking at the images) and human approval are recorded in qa.md.
 """
 import hashlib
+import importlib.util
 import json
 import re
 import subprocess
@@ -154,6 +155,24 @@ if texts:
           f"smallest {s['px']:.0f} px ≈ {s['px'] * 0.36:.1f} pt on a 390 px screen ({s['file']}: \"{s['text']}\")")
 else:
     check("Smallest visible text ≥ 24 px (≈ 8.6 pt on a phone)", False, ts.stderr.strip()[:200])
+
+# 9. Website facts checked against the stored source (scripts/verify_sources.py writes `verification`)
+sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+facts = [f for f in sources["facts"] if f.get("status") == "verified"]
+unrecorded = [f["id"] for f in facts if "verification" not in f]
+failed_ex = [f["id"] for f in facts if f.get("verification", {}).get("method") == "excerpt" and not f["verification"].get("found")]
+n_ex = sum(1 for f in facts if f.get("verification", {}).get("method") == "excerpt")
+n_manual = sum(1 for f in facts if f.get("verification", {}).get("method") == "manual")
+check("Website facts verified against the stored source (verify_sources.py)", not unrecorded and not failed_ex and n_ex > 0,
+      "; ".join([f"not checked: {', '.join(unrecorded)}"] * bool(unrecorded) + [f"excerpt missing: {', '.join(failed_ex)}"] * bool(failed_ex))
+      or f"{n_ex} by excerpt + SHA-256, {n_manual} manual (labels, Instagram)")
+
+# 10. The approval belongs to the current plan (scripts/approve_plan.py)
+spec = importlib.util.spec_from_file_location("approve_plan", ROOT / "scripts" / "approve_plan.py")
+approve_plan = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(approve_plan)
+problem = approve_plan.approval_problem(plan)
+check("Plan approval matches the current plan (SHA-256)", problem is None, problem or f"sha256 {approve_plan.plan_hash(plan)[:16]}…")
 
 report = {"results": results, "assets": asset_info}
 (ROOT / "output" / "qa_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

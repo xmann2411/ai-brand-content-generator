@@ -12,7 +12,19 @@
       "use_in": [
         "post1",
         "post3"
-      ]
+      ],
+      "excerpts": [
+        "djedom vlasnika tvrtke Hermes International",
+        "Rođen u Vodicama u Dalmaciji",
+        "uzgoju smokvi, maslina i vina"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/001.txt",
+        "source_sha256": "8dff52e7bad118fb744fecf2148ebbcc1458e3dd3faf13637b0d09bacd0b062e",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "story-character",
@@ -21,14 +33,35 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/prica-o-dida-bozi/",
       "use_in": [
         "post3"
-      ]
+      ],
+      "excerpts": [
+        "sretan, druželjubiv i uvijek nasmiješen čovjek",
+        "nikada nije prigovarao"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/001.txt",
+        "source_sha256": "8dff52e7bad118fb744fecf2148ebbcc1458e3dd3faf13637b0d09bacd0b062e",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "logo-real-dida",
       "status": "verified",
       "claim": "The logo is an illustration based on the real Dida Boža.",
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/je-li-osoba-na-vasem-logotipu-ilustracija-stvarnog-dide-boze/",
-      "use_in": []
+      "use_in": [],
+      "excerpts": [
+        "na logotipu je ilustracija izvedena po stvarnom liku dide Bože"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/m00.txt",
+        "source_sha256": "cac1f3b681504f2f323d641f988834f5018dfcee57134d7abadbb0e4280d2367",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "quote-priroda",
@@ -37,7 +70,17 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/tko-je-dida-boza/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "Priroda je u najmanjemu najveća"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/m13.txt",
+        "source_sha256": "c536d01746d19238b643f979c0b0e15828afbda1979ea1c8b0704c28f7ded95c",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "hand-opened-figs",
@@ -47,7 +90,17 @@
       "use_in": [
         "post1",
         "post3"
-      ]
+      ],
+      "excerpts": [
+        "Svaka smokva se ručno otvara i detaljno pregledava"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/m16.txt",
+        "source_sha256": "bb5601967a893a8bd00c7b21cf495df5571bd0cce1d64895cb86a93648c73315",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "fig-first-product",
@@ -56,7 +109,17 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/prica-o-dida-bozi/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "prvi proizvod, inspiracija za ostali asortiman i nositeljica brojnih nagrada"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/001.txt",
+        "source_sha256": "8dff52e7bad118fb744fecf2148ebbcc1458e3dd3faf13637b0d09bacd0b062e",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "fig-awards",
@@ -65,7 +128,19 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/nagrade-i-priznanja/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "Zlatna medalja za džem od smokve, Preserves Fancy Food Show (New York 2004)",
+        "najbolji rezultat u slijepom kušanju među 10 džemova od smokve",
+        "Džem smokva 240g. osvaja dvije zvjezdice"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/r07.txt",
+        "source_sha256": "2bd5cc1d507c77f4985b34d569844e29f0977d4929b6d89ba52b7a24c9bd4459",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "fig-name-label",
@@ -74,7 +149,11 @@
       "url": "https://www.didaboza.hr/site/assets/files/1053/ekoloski_dzem_smokva_240g__3.png",
       "use_in": [
         "post1"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "label or product photo; read by hand from the image"
+      }
     },
     {
       "id": "fig-fruit-content",
@@ -83,7 +162,18 @@
       "url": "https://www.didaboza.hr/hr/proizvodi/ekoloski-dzemovi/ekoloski-dzem-smokva/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "Proizvedeno od 65g voća na 100g proizvoda",
+        "iz ekološkog uzgoja"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/009.txt",
+        "source_sha256": "ddca72b619f47e6443ee27c75cbfbf4b56e8e70709d070e54bc3e1b06af2a5eb",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "fig-uses",
@@ -92,7 +182,20 @@
       "url": "https://www.didaboza.hr/hr/proizvodi/ekoloski-dzemovi/ekoloski-dzem-smokva/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "kao glazuru za mesno pečenje",
+        "kao dodatak na pizzi s pršutom",
+        "uz suhomesnate nareske",
+        "kao punjenje za pile ili puricu"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/009.txt",
+        "source_sha256": "ddca72b619f47e6443ee27c75cbfbf4b56e8e70709d070e54bc3e1b06af2a5eb",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "fig-cheeses",
@@ -101,7 +204,19 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/koje-sireve-preporucujete-uz-dzem-od-smokve/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "s kremastim, zrelim i sirevima s plemenitom plijesni",
+        "s oštrim kozjim i ovčjim sirom",
+        "sa svježim sirom, skutom, mascarponeom i ricottom"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/m03.txt",
+        "source_sha256": "aa478a5179bfa5005981b3dcdcdd17d8d1805c4a26546ae1c8553d6ae8dc5e4e",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "recipe-brie",
@@ -110,7 +225,19 @@
       "url": "https://www.didaboza.hr/hr/recepti/brie-torta/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "200 gBrie sir",
+        "Posipati orahe po cijeloj površini sira",
+        "Servirati hladno"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/129.txt",
+        "source_sha256": "0fd619bb64ba6c596aee9fa4dd3a6c859abe0a6b255f08d7eaedd24b633c7e04",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "pancakes-blog",
@@ -119,7 +246,17 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/aktualno/dida-bozin-dorucak/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "u svoje omiljene palačinke dodajte Dida Boža eko džemove"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/082.txt",
+        "source_sha256": "6d03ceded59a77a57ec306bcae541282b5c35ef522b27e947e7240d4b13ca535",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "plum-label",
@@ -128,7 +265,11 @@
       "url": "https://www.didaboza.hr/site/assets/files/1838/wsljiva-db-240g-packshot.png",
       "use_in": [
         "post2"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "label or product photo; read by hand from the image"
+      }
     },
     {
       "id": "plum-ingredients",
@@ -137,7 +278,18 @@
       "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/pekmez-sljiva-240/",
       "use_in": [
         "post2"
-      ]
+      ],
+      "excerpts": [
+        "Sastojci: šljiva. Sadrži prirodno prisutne šećere",
+        "Proizvedeno od 300 g voća na 100 g proizvoda"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/036.txt",
+        "source_sha256": "81aedca220179623143aece8d0f53235d0ce36af26f3d5625eb7015225e87d72",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "plum-not-eco",
@@ -146,7 +298,17 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/koja-je-razlika-izmedju-ekoloskih-i-ekstra-konvencionalnih-dzemova/",
       "use_in": [
         "post2"
-      ]
+      ],
+      "excerpts": [
+        "Dida Boža pekmez od šljiva nisu ekološki proizvodi"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/m02.txt",
+        "source_sha256": "dfb69a4a559196206b6d4ab875cfa0be49524433a07ab17f0f12183764c98155",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "plum-uses",
@@ -155,7 +317,19 @@
       "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/pekmez-sljiva-240/",
       "use_in": [
         "post2"
-      ]
+      ],
+      "excerpts": [
+        "s domaćim okruglicama od tijesta",
+        "uz kozji i ovčji sir",
+        "uz divljač i ostale vrste pečenog mesa"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/036.txt",
+        "source_sha256": "81aedca220179623143aece8d0f53235d0ce36af26f3d5625eb7015225e87d72",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "plum-sizes",
@@ -164,7 +338,18 @@
       "url": "https://www.didaboza.hr/hr/proizvodi/pekmezi/",
       "use_in": [
         "post2"
-      ]
+      ],
+      "excerpts": [
+        "pekmez, 240 g",
+        "pekmez, 650 g"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/035.txt",
+        "source_sha256": "9df836603d0d720b15b8c40defefed95c1a4a14eb32257e5569f8737828c78c2",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "where-to-buy",
@@ -174,7 +359,20 @@
       "use_in": [
         "post2",
         "post3"
-      ]
+      ],
+      "excerpts": [
+        "potražite na policama sljedećih trgovina",
+        "Konzum",
+        "Studenac",
+        "Dida Boža Gift shopu u Vodicama"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/063.txt",
+        "source_sha256": "03835876727ae433bd62aeef910a8ce2f1ab27bd6c58e17814f57dfc226c7088",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "brand-colors",
@@ -185,7 +383,22 @@
         "post1",
         "post2",
         "post3"
-      ]
+      ],
+      "excerpts": [
+        "#263522",
+        "#a87320",
+        "#efebe7",
+        "#471602",
+        "#73665a",
+        "#ec6816"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/assets/site_0.css",
+        "source_sha256": "6e8af39f827737cc28257b6946c6d6845538649e40f71831a8e80f308a122fc3",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "brand-fonts",
@@ -195,7 +408,19 @@
       "use_in": [
         "post1",
         "post2"
-      ]
+      ],
+      "excerpts": [
+        "font-family:'Lora'",
+        "font-family:'Open Sans'",
+        "font-family:'Patrick Hand'"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/assets/site_0.css",
+        "source_sha256": "6e8af39f827737cc28257b6946c6d6845538649e40f71831a8e80f308a122fc3",
+        "checked_at": "2026-11-28"
+      }
     },
     {
       "id": "logo-files",
@@ -206,7 +431,11 @@
         "post1",
         "post2",
         "post3"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "label or product photo; read by hand from the image"
+      }
     },
     {
       "id": "plum-hit-winter",
@@ -215,7 +444,11 @@
       "url": null,
       "use_in": [
         "post2"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "assumption, not a verified fact"
+      }
     },
     {
       "id": "ig-colors",
@@ -225,7 +458,11 @@
       "use_in": [
         "post1",
         "post2"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "Instagram post (not stored offline); checked by hand in the browser"
+      }
     },
     {
       "id": "ig-headline-style",
@@ -235,7 +472,11 @@
       "use_in": [
         "post1",
         "post2"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "Instagram post (not stored offline); checked by hand in the browser"
+      }
     },
     {
       "id": "ig-format",
@@ -246,7 +487,11 @@
         "post1",
         "post2",
         "post3"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "Instagram post (not stored offline); checked by hand in the browser"
+      }
     },
     {
       "id": "ig-hashtags",
@@ -257,7 +502,11 @@
         "post1",
         "post2",
         "post3"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "Instagram post (not stored offline); checked by hand in the browser"
+      }
     },
     {
       "id": "ig-real-man",
@@ -266,14 +515,22 @@
       "url": "https://www.instagram.com/dida_boza/p/DeJqH4rtQnL/",
       "use_in": [
         "post3"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "Instagram post (not stored offline); checked by hand in the browser"
+      }
     },
     {
       "id": "ig-low-engagement",
       "status": "verified",
       "claim": "The brand's own posts have no comments; the collab reel with @croatia_instagram has 215 likes and 8 comments.",
       "url": "https://www.instagram.com/croatia_instagram/reel/DfFC_jDox-9/",
-      "use_in": []
+      "use_in": [],
+      "verification": {
+        "method": "manual",
+        "reason": "Instagram post (not stored offline); checked by hand in the browser"
+      }
     },
     {
       "id": "plum-25-fruits",
@@ -282,7 +539,11 @@
       "url": "https://www.didaboza.hr/site/assets/files/1838/wsljiva-db-240g-packshot.png",
       "use_in": [
         "post2"
-      ]
+      ],
+      "verification": {
+        "method": "manual",
+        "reason": "label or product photo; read by hand from the image"
+      }
     },
     {
       "id": "brie-tastings",
@@ -291,7 +552,17 @@
       "url": "https://www.didaboza.hr/hr/o-dida-bozi/cesta-pitanja/na-degustacijama-u-trgovinama-cesto-imate-tortu-od-briea-sa-dzemom-od-smokava-kako-se-ona-priprema/",
       "use_in": [
         "post1"
-      ]
+      ],
+      "excerpts": [
+        "Na degustacijama u trgovinama često imate tortu od Briea sa džemom od smokava"
+      ],
+      "verification": {
+        "method": "excerpt",
+        "found": true,
+        "source_file": "crawl/txt/m08.txt",
+        "source_sha256": "737e70cf624a2c11000a1c6312f5c05265576dc2a00ca385c2e380ca0beefb14",
+        "checked_at": "2026-11-28"
+      }
     }
   ],
   "do_not_use": [

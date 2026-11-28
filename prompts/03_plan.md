@@ -27,4 +27,6 @@ Rules:
 - List the risks for each post and the dates (has the date of the event or offer already passed?).
 
 Write `plan.json` following `prompts/schemas.md` (including `assets_required` with `url` and `save_as` from `brief.json`).
-Write `plan.md` for reading and **stop: ask the user for approval**. After approval, record `status` and `approval`.
+Write `plan.md` for reading and **stop: ask the user for approval**. After approval, run
+`python scripts/approve_plan.py --by "<name>" --decision "…"`: it records the approval together with the plan's SHA-256.
+If the plan is changed later, the approval becomes stale and `npm run qa` fails until the plan is approved again.

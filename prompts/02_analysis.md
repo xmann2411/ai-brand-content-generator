@@ -29,4 +29,7 @@ In `analysis.md`, mark every claim: **[V]** verified (with a link), **[A]** assu
 - unavailable sources.
 
 Write `sources.json` exactly as described in `prompts/schemas.md` (keys `facts`, `do_not_use`, `unavailable`).
+For every fact from the website, add `excerpts`: one or more short phrases copied **verbatim** (in Croatian) from the page.
+Then run `python scripts/verify_sources.py`: it checks each excerpt against the stored page text, records the result and the
+source SHA-256 in `verification`, and marks label photos and Instagram facts as `manual`. Fix every excerpt it cannot find.
 Quotes from Croatian sources stay in Croatian, with an English explanation where needed.

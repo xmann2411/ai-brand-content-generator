@@ -54,6 +54,16 @@
       "check": "Smallest visible text ≥ 24 px (≈ 8.6 pt on a phone)",
       "ok": true,
       "detail": "smallest 24 px ≈ 8.6 pt on a 390 px screen (post1_slide1.html: \"1/6\")"
+    },
+    {
+      "check": "Website facts verified against the stored source (verify_sources.py)",
+      "ok": true,
+      "detail": "20 by excerpt + SHA-256, 10 manual (labels, Instagram)"
+    },
+    {
+      "check": "Plan approval matches the current plan (SHA-256)",
+      "ok": true,
+      "detail": "sha256 f52e1ef75b854b4b…"
     }
   ],
   "assets": {
