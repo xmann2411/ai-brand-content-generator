@@ -1,5 +1,7 @@
 # AI brand content generator: three Instagram posts for Dida Boža
 
+[![tests](https://github.com/xmann2411/ai-brand-content-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/xmann2411/ai-brand-content-generator/actions/workflows/tests.yml)
+
 A repeatable process from a brief to three finished Instagram posts for the Croatian brand **Dida Boža** ([@dida_boza](https://www.instagram.com/dida_boza/), [didaboza.hr](https://www.didaboza.hr/)).
 
 An agent in Claude Code produces the analysis, plan and copy, following the prompts in `prompts/`. Code produces the visuals and runs the checks.
